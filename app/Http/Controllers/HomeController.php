@@ -37,7 +37,7 @@ class HomeController extends Controller
                     'cta' => 'Baca analisisnya',
                 ],
                 [
-                    // 'title' => 'Mau cek unit hari ini',
+                    'title' => 'Mau cek unit hari ini',
                     // 'body' => 'Buka checklist di HP saat melihat mobil. Tandai setiap poin, lalu lihat apa yang perlu ditanyakan ke penjual atau mekanik.',
                     // 'href' => route('checklist.index'),
                     // 'cta' => 'Buka checklist',
