@@ -1,0 +1,385 @@
+{
+  "categories": [
+    {
+      "id": "dokumen",
+      "label": "Dokumen",
+      "critical": true
+    },
+    {
+      "id": "eksterior",
+      "label": "Eksterior",
+      "critical": false
+    },
+    {
+      "id": "interior",
+      "label": "Interior",
+      "critical": false
+    },
+    {
+      "id": "mesin",
+      "label": "Mesin",
+      "critical": false
+    },
+    {
+      "id": "transmisi",
+      "label": "Transmisi",
+      "critical": false
+    },
+    {
+      "id": "kaki-kaki",
+      "label": "Kaki-kaki",
+      "critical": true
+    },
+    {
+      "id": "rem",
+      "label": "Rem",
+      "critical": true
+    },
+    {
+      "id": "kelistrikan",
+      "label": "Kelistrikan",
+      "critical": false
+    },
+    {
+      "id": "test-drive",
+      "label": "Test drive",
+      "critical": false
+    }
+  ],
+  "items": [
+    {
+      "id": "dok-rangka-mesin",
+      "category": "dokumen",
+      "title": "Nomor rangka dan nomor mesin cocok dengan STNK dan BPKB",
+      "how": [
+        "Minta STNK dan BPKB asli.",
+        "Cocokkan nomor rangka (biasanya di bawah jok depan atau di dekat kaca depan) dan nomor mesin (di blok mesin) dengan kedua dokumen."
+      ],
+      "ifProblem": "Nomor yang tidak cocok adalah tanda bahaya serius. Jangan lanjutkan transaksi sebelum jelas."
+    },
+    {
+      "id": "dok-nama",
+      "category": "dokumen",
+      "title": "Nama di STNK dan BPKB sesuai dengan penjual atau ada surat kuasa",
+      "how": [
+        "Cocokkan nama pemilik di dokumen dengan KTP penjual.",
+        "Jika berbeda, tanyakan alasan dan minta kuitansi serta surat kuasa dari pemilik di dokumen."
+      ],
+      "ifProblem": "Proses balik nama bisa sulit. Pastikan ada dokumen pendukung sebelum membayar."
+    },
+    {
+      "id": "dok-pajak",
+      "category": "dokumen",
+      "title": "Pajak tahunan masih berlaku",
+      "how": [
+        "Lihat tanggal berlaku pajak di STNK.",
+        "Jika bisa, cek tunggakan lewat aplikasi atau situs Samsat daerah."
+      ],
+      "ifProblem": "Tunggakan pajak dan dendanya akan menjadi tanggungan Anda. Perhitungkan dalam harga."
+    },
+    {
+      "id": "dok-servis",
+      "category": "dokumen",
+      "title": "Buku atau riwayat servis tersedia",
+      "how": [
+        "Minta buku servis atau nota servis.",
+        "Perhatikan apakah jarak tempuh di catatan servis naik secara wajar."
+      ],
+      "ifProblem": "Tanpa riwayat servis, kondisi perawatan sulit dipastikan. Lebih penting lagi membawa mobil ke bengkel."
+    },
+    {
+      "id": "dok-faktur",
+      "category": "dokumen",
+      "title": "Faktur dan kunci cadangan",
+      "how": [
+        "Tanyakan faktur pembelian pertama.",
+        "Tanyakan apakah kunci cadangan tersedia."
+      ],
+      "ifProblem": "Kunci cadangan yang hilang perlu dibuat ulang dengan biaya tambahan."
+    },
+    {
+      "id": "eks-cat",
+      "category": "eksterior",
+      "title": "Warna dan kilap cat seragam di semua panel",
+      "how": [
+        "Lihat bodi dari samping di tempat terang.",
+        "Bandingkan warna pintu, spatbor, dan kap mesin. Perbedaan warna bisa menandakan bekas perbaikan."
+      ],
+      "ifProblem": "Tanyakan bagian mana yang pernah dicat ulang dan mengapa."
+    },
+    {
+      "id": "eks-celah",
+      "category": "eksterior",
+      "title": "Celah antar panel rata",
+      "how": [
+        "Perhatikan celah antara pintu dan bodi, serta kap mesin dan spatbor.",
+        "Celah yang lebar di satu sisi bisa menandakan bekas tabrakan."
+      ],
+      "ifProblem": "Bisa jadi bekas tabrakan. Periksa lebih lanjut di bengkel atau jasa inspeksi."
+    },
+    {
+      "id": "eks-karat",
+      "category": "eksterior",
+      "title": "Tidak ada karat di kolong, lis pintu, dan lingkar roda",
+      "how": [
+        "Lihat bagian bawah pintu dan lingkar roda.",
+        "Jika memungkinkan, lihat kolong mobil dengan senter."
+      ],
+      "ifProblem": "Karat ringan masih bisa ditangani. Karat yang menembus pelat perlu perbaikan besar."
+    },
+    {
+      "id": "eks-ban",
+      "category": "eksterior",
+      "title": "Kondisi dan keausan ban",
+      "how": [
+        "Periksa ketebalan alur ban.",
+        "Lihat apakah ban aus tidak rata, misalnya hanya di sisi dalam."
+      ],
+      "ifProblem": "Ban aus tidak rata bisa menandakan masalah keselarasan roda atau kaki-kaki."
+    },
+    {
+      "id": "eks-kaca-lampu",
+      "category": "eksterior",
+      "title": "Kaca dan lampu tidak retak atau berembun",
+      "how": [
+        "Periksa kaca depan dari retakan kecil.",
+        "Periksa lampu depan dan belakang dari embun di dalam rumah lampu."
+      ],
+      "ifProblem": "Retak di kaca depan bisa melebar. Embun di lampu bisa menandakan rumah lampu bocor."
+    },
+    {
+      "id": "int-banjir",
+      "category": "interior",
+      "title": "Tidak ada tanda bekas banjir",
+      "how": [
+        "Cium bau kabin: bau apak atau lembap patut dicurigai.",
+        "Periksa karat di rel jok dan baut bawah dasbor.",
+        "Angkat karpet dan cari sisa lumpur atau bekas garis air."
+      ],
+      "ifProblem": "Mobil bekas banjir berisiko mengalami masalah kelistrikan jangka panjang. Sebaiknya hindari."
+    },
+    {
+      "id": "int-odometer",
+      "category": "interior",
+      "title": "Jarak tempuh di odometer masuk akal",
+      "how": [
+        "Bandingkan angka odometer dengan catatan servis terakhir.",
+        "Bandingkan dengan keausan setir, tuas transmisi, dan pedal."
+      ],
+      "ifProblem": "Setir dan pedal yang sangat aus dengan angka odometer rendah bisa menandakan angka telah diubah."
+    },
+    {
+      "id": "int-jok",
+      "category": "interior",
+      "title": "Jok dan sabuk pengaman berfungsi",
+      "how": [
+        "Coba atur posisi jok.",
+        "Tarik semua sabuk pengaman dengan cepat. Sabuk harus terkunci."
+      ],
+      "ifProblem": "Sabuk pengaman yang tidak terkunci harus diganti sebelum mobil dipakai."
+    },
+    {
+      "id": "int-ac",
+      "category": "interior",
+      "title": "AC dingin dan tidak berbau",
+      "how": [
+        "Nyalakan AC di suhu terendah selama beberapa menit.",
+        "Rasakan dinginnya angin dan cium baunya."
+      ],
+      "ifProblem": "AC yang tidak dingin bisa karena freon habis hingga kompresor rusak. Biayanya beragam."
+    },
+    {
+      "id": "mes-dingin",
+      "category": "mesin",
+      "title": "Mesin mudah dinyalakan dalam keadaan dingin",
+      "how": [
+        "Minta penjual tidak menyalakan mesin sebelum Anda datang.",
+        "Raba kap mesin. Jika sudah hangat, tanyakan alasannya."
+      ],
+      "ifProblem": "Mesin yang sulit hidup saat dingin bisa menandakan masalah pengapian atau bahan bakar."
+    },
+    {
+      "id": "mes-rembes",
+      "category": "mesin",
+      "title": "Tidak ada rembesan oli",
+      "how": [
+        "Lihat sekeliling blok mesin dan bagian bawah mesin.",
+        "Rembes artinya ada oli yang keluar sedikit demi sedikit dan membuat permukaan basah atau berkerak."
+      ],
+      "ifProblem": "Rembes ringan biasanya karena seal atau paking. Rembes banyak perlu diperiksa mekanik."
+    },
+    {
+      "id": "mes-asap",
+      "category": "mesin",
+      "title": "Warna asap knalpot normal",
+      "how": [
+        "Lihat asap knalpot saat mesin dinyalakan dan saat digas.",
+        "Asap putih tebal atau kebiruan patut dicurigai."
+      ],
+      "ifProblem": "Asap kebiruan bisa menandakan oli ikut terbakar. Periksakan ke bengkel."
+    },
+    {
+      "id": "mes-pendingin",
+      "category": "mesin",
+      "title": "Air radiator bersih dan tidak berkurang",
+      "how": [
+        "Saat mesin dingin, lihat tabung cadangan air radiator.",
+        "Air harus jernih sesuai warna cairannya, tidak keruh atau berminyak."
+      ],
+      "ifProblem": "Air radiator berminyak bisa menandakan masalah serius di mesin."
+    },
+    {
+      "id": "mes-suara",
+      "category": "mesin",
+      "title": "Suara mesin halus tanpa ketukan",
+      "how": [
+        "Dengarkan mesin saat langsam (diam) dan saat digas perlahan.",
+        "Perhatikan bunyi ketukan atau bunyi kasar yang berulang."
+      ],
+      "ifProblem": "Bunyi ketukan perlu diperiksa mekanik sebelum membeli."
+    },
+    {
+      "id": "trs-perpindahan",
+      "category": "transmisi",
+      "title": "Perpindahan gigi halus",
+      "how": [
+        "Manual: masukkan semua gigi saat test drive. Tidak boleh ada bunyi gemeretak.",
+        "Otomatis: rasakan hentakan saat perpindahan P → R → D."
+      ],
+      "ifProblem": "Masalah transmisi termasuk perbaikan mahal. Periksakan ke bengkel."
+    },
+    {
+      "id": "trs-oli",
+      "category": "transmisi",
+      "title": "Riwayat ganti oli transmisi (mobil otomatis)",
+      "how": [
+        "Cari catatan ganti oli transmisi di riwayat servis."
+      ],
+      "ifProblem": "Oli transmisi yang tidak pernah diganti menambah risiko kerusakan transmisi otomatis."
+    },
+    {
+      "id": "kk-pantul",
+      "category": "kaki-kaki",
+      "title": "Peredam kejut tidak memantul berlebihan",
+      "how": [
+        "Tekan kuat setiap sudut mobil lalu lepas.",
+        "Mobil seharusnya kembali diam setelah sekitar satu pantulan."
+      ],
+      "ifProblem": "Peredam kejut (shock absorber) mungkin aus. Pengendalian mobil bisa terganggu."
+    },
+    {
+      "id": "kk-bunyi",
+      "category": "kaki-kaki",
+      "title": "Tidak ada bunyi dari kaki-kaki di jalan rusak",
+      "how": [
+        "Saat test drive, lewati jalan tidak rata atau polisi tidur pelan-pelan dengan radio mati.",
+        "Kaki-kaki adalah komponen di sekitar roda: per, peredam kejut, dan sambungan kemudi."
+      ],
+      "ifProblem": "Bunyi bisa berasal dari komponen yang aus. Beberapa berkaitan dengan keselamatan."
+    },
+    {
+      "id": "kk-setir",
+      "category": "kaki-kaki",
+      "title": "Setir lurus dan tidak menarik ke satu sisi",
+      "how": [
+        "Di jalan lurus dan rata, lepaskan genggaman setir sebentar dengan aman.",
+        "Mobil seharusnya tetap lurus."
+      ],
+      "ifProblem": "Bisa karena keselarasan roda atau komponen kemudi. Periksakan di bengkel."
+    },
+    {
+      "id": "rem-pakem",
+      "category": "rem",
+      "title": "Rem pakem dan mobil tidak menarik ke satu sisi saat mengerem",
+      "how": [
+        "Di jalan sepi, rem dengan cukup kuat dari kecepatan sedang.",
+        "Perhatikan apakah mobil berbelok sendiri."
+      ],
+      "ifProblem": "Rem berkaitan langsung dengan keselamatan. Jangan lanjutkan sebelum diperiksa."
+    },
+    {
+      "id": "rem-bunyi",
+      "category": "rem",
+      "title": "Tidak ada bunyi atau getaran saat mengerem",
+      "how": [
+        "Dengarkan bunyi berdecit atau gesekan logam.",
+        "Rasakan getaran di pedal rem atau setir."
+      ],
+      "ifProblem": "Kampas atau piringan rem mungkin perlu diganti."
+    },
+    {
+      "id": "rem-tangan",
+      "category": "rem",
+      "title": "Rem tangan menahan mobil di tanjakan",
+      "how": [
+        "Berhenti di tanjakan, tarik rem tangan, dan lepaskan rem kaki perlahan."
+      ],
+      "ifProblem": "Rem tangan perlu disetel atau diperbaiki."
+    },
+    {
+      "id": "lis-indikator",
+      "category": "kelistrikan",
+      "title": "Lampu peringatan di dasbor padam setelah mesin menyala",
+      "how": [
+        "Putar kunci ke posisi ON: lampu indikator menyala.",
+        "Setelah mesin hidup, semua lampu peringatan seharusnya padam."
+      ],
+      "ifProblem": "Lampu peringatan yang tetap menyala menandakan ada sistem yang perlu diperiksa."
+    },
+    {
+      "id": "lis-fitur",
+      "category": "kelistrikan",
+      "title": "Power window, kunci sentral, dan spion elektrik berfungsi",
+      "how": [
+        "Coba semua tombol satu per satu."
+      ],
+      "ifProblem": "Biasanya perbaikan ringan, tetapi bisa dijadikan bahan tawar."
+    },
+    {
+      "id": "lis-lampu",
+      "category": "kelistrikan",
+      "title": "Semua lampu luar menyala",
+      "how": [
+        "Minta bantuan orang lain untuk melihat lampu depan, sein, rem, dan mundur."
+      ],
+      "ifProblem": "Biasanya hanya bohlam, tetapi pastikan bukan masalah kabel."
+    },
+    {
+      "id": "lis-aki",
+      "category": "kelistrikan",
+      "title": "Kondisi aki",
+      "how": [
+        "Lihat tanggal produksi aki jika tertera.",
+        "Perhatikan kerak putih di kepala aki."
+      ],
+      "ifProblem": "Aki tua perlu diganti dalam waktu dekat. Perhitungkan biayanya."
+    },
+    {
+      "id": "td-akselerasi",
+      "category": "test-drive",
+      "title": "Tarikan mesin responsif tanpa tersendat",
+      "how": [
+        "Injak gas bertahap dari kecepatan rendah ke sedang."
+      ],
+      "ifProblem": "Tersendat bisa karena masalah bahan bakar, pengapian, atau transmisi."
+    },
+    {
+      "id": "td-suhu",
+      "category": "test-drive",
+      "title": "Penunjuk suhu mesin stabil",
+      "how": [
+        "Perhatikan penunjuk suhu selama 15–20 menit berkendara."
+      ],
+      "ifProblem": "Suhu yang naik terus menandakan masalah pendinginan. Mesin bisa rusak berat jika dibiarkan."
+    },
+    {
+      "id": "td-getaran",
+      "category": "test-drive",
+      "title": "Tidak ada getaran di setir pada kecepatan tinggi",
+      "how": [
+        "Jika memungkinkan, berkendara di kecepatan 60–80 km/jam."
+      ],
+      "ifProblem": "Bisa karena ban perlu balancing atau komponen kaki-kaki aus."
+    }
+  ]
+}

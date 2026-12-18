@@ -1,0 +1,82 @@
+{
+  "cvt": {
+    "term": "CVT",
+    "definition": "Continuously Variable Transmission. Transmisi otomatis tanpa perpindahan gigi yang terasa. Tarikannya halus, tetapi butuh oli khusus yang diganti sesuai jadwal."
+  },
+  "at": {
+    "term": "A/T",
+    "definition": "Automatic Transmission. Transmisi otomatis konvensional dengan perpindahan gigi bertingkat, misalnya 4-percepatan."
+  },
+  "mt": {
+    "term": "M/T",
+    "definition": "Manual Transmission. Pengemudi memindahkan gigi sendiri dengan pedal kopling."
+  },
+  "kaki-kaki": {
+    "term": "Kaki-kaki",
+    "definition": "Sebutan untuk komponen di sekitar roda: per, peredam kejut (shock absorber), dan sambungan kemudi. Berpengaruh pada kenyamanan dan keselamatan."
+  },
+  "rembes": {
+    "term": "Rembes",
+    "definition": "Oli atau cairan yang keluar sedikit demi sedikit sehingga permukaan komponen basah atau berkerak. Belum menetes, tetapi tanda ada seal yang mulai aus."
+  },
+  "odometer": {
+    "term": "Odometer",
+    "definition": "Penunjuk total jarak tempuh mobil di dasbor. Angkanya bisa diubah, jadi perlu dicocokkan dengan riwayat servis."
+  },
+  "stnk": {
+    "term": "STNK",
+    "definition": "Surat Tanda Nomor Kendaraan. Bukti kendaraan terdaftar dan pajaknya dibayar. Wajib dibawa saat berkendara."
+  },
+  "bpkb": {
+    "term": "BPKB",
+    "definition": "Buku Pemilik Kendaraan Bermotor. Bukti kepemilikan mobil. Dokumen paling penting saat jual beli."
+  },
+  "nomor-rangka": {
+    "term": "Nomor rangka",
+    "definition": "Nomor unik yang tercetak di rangka mobil. Harus sama dengan yang tertulis di STNK dan BPKB."
+  },
+  "pkb": {
+    "term": "PKB",
+    "definition": "Pajak Kendaraan Bermotor. Pajak tahunan yang dibayar di Samsat. Besarnya berbeda per provinsi."
+  },
+  "rack-steer": {
+    "term": "Rack steer",
+    "definition": "Komponen yang meneruskan putaran setir ke roda depan. Jika aus, setir terasa kocak dan bisa berbunyi."
+  },
+  "shock-absorber": {
+    "term": "Shock absorber",
+    "definition": "Peredam kejut. Meredam pantulan per agar mobil tidak terus memantul setelah melewati jalan tidak rata."
+  },
+  "engine-mounting": {
+    "term": "Engine mounting",
+    "definition": "Karet dudukan mesin yang meredam getaran mesin agar tidak terasa ke kabin."
+  },
+  "kopling": {
+    "term": "Kopling",
+    "definition": "Komponen di mobil manual yang menyambung dan memutus tenaga mesin ke roda saat pindah gigi. Kampasnya aus seiring pemakaian."
+  },
+  "tangan-pertama": {
+    "term": "Tangan pertama",
+    "definition": "Mobil yang baru dimiliki satu orang sejak baru. Riwayatnya lebih mudah dilacak, tetapi tidak menjamin perawatan rutin."
+  },
+  "langsam": {
+    "term": "Langsam",
+    "definition": "Kondisi mesin menyala tetapi mobil diam dan pedal gas tidak diinjak."
+  },
+  "rwd": {
+    "term": "RWD",
+    "definition": "Rear-Wheel Drive (penggerak roda belakang). Tenaga mesin disalurkan ke roda belakang lewat gardan. Kuat menanjak saat beban penuh."
+  },
+  "fwd": {
+    "term": "FWD",
+    "definition": "Front-Wheel Drive (penggerak roda depan). Tenaga mesin langsung memutar roda depan. Lebih efisien ruang kabin dan irit BBM."
+  },
+  "ladder-frame": {
+    "term": "Ladder frame",
+    "definition": "Konstruksi sasis berbentuk rangka tangga baja tebal yang terpisah dari bodi (seperti pada Kijang Innova). Sangat kuat menahan beban berat dan jalan rusak."
+  },
+  "judder": {
+    "term": "Judder",
+    "definition": "Getaran menggerenjal saat mobil otomatis/CVT mulai bergerak dari posisi berhenti, sering menandakan keausan atau telat ganti oli transmisi."
+  }
+}

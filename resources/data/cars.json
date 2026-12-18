@@ -1,0 +1,3417 @@
+[
+  {
+    "slug": "toyota-avanza-2015-2021",
+    "brand": "Toyota",
+    "model": "Avanza",
+    "generation": "Grand New / Facelift RWD (F653/F654)",
+    "yearStart": 2015,
+    "yearEnd": 2021,
+    "body": "mpv",
+    "seats": {
+      "value": 7,
+      "status": "verified",
+      "sourceIds": [
+        "toyota-astra"
+      ]
+    },
+    "summary": "MPV tujuh kursi berpenggerak roda belakang (RWD) yang sangat mudah dirawat di hampir seluruh bengkel Indonesia. Mesin Dual VVT-i sejak akhir 2015 lebih halus dibanding generasi awal. Bantingan suspensi agak memantul dan peredaman kabin biasa saja.",
+    "variants": [
+      {
+        "id": "1-3-g-mt",
+        "name": "1.3 G M/T",
+        "transmission": "manual",
+        "transmissionLabel": "5-speed manual",
+        "engineCc": {
+          "value": 1329,
+          "status": "verified",
+          "sourceIds": [
+            "toyota-astra"
+          ],
+          "note": "Mesin 1NR-VE 4-silinder DOHC Dual VVT-i."
+        },
+        "fuel": "bensin",
+        "powerPs": {
+          "value": 98,
+          "status": "verified",
+          "sourceIds": [
+            "toyota-astra"
+          ]
+        },
+        "fuelEconomy": {
+          "value": {
+            "min": 11,
+            "max": 14
+          },
+          "status": "estimated",
+          "sourceIds": [
+            "bengkel-komunitas"
+          ],
+          "note": "Pemakaian kombinasi kota dan luar kota."
+        },
+        "marketPrice": {
+          "value": {
+            "min": 118000000,
+            "max": 165000000
+          },
+          "status": "estimated",
+          "sourceIds": [
+            "pasar-id"
+          ],
+          "note": "Bergantung tahun (2015 awal hingga facelift 2019–2021) dan kondisi fisik."
+        }
+      },
+      {
+        "id": "1-3-g-at",
+        "name": "1.3 G A/T",
+        "transmission": "automatic",
+        "transmissionLabel": "4-speed otomatis",
+        "engineCc": {
+          "value": 1329,
+          "status": "verified",
+          "sourceIds": [
+            "toyota-astra"
+          ],
+          "note": "Mesin 1NR-VE 4-silinder DOHC Dual VVT-i."
+        },
+        "fuel": "bensin",
+        "powerPs": {
+          "value": 98,
+          "status": "verified",
+          "sourceIds": [
+            "toyota-astra"
+          ]
+        },
+        "fuelEconomy": {
+          "value": {
+            "min": 9,
+            "max": 12
+          },
+          "status": "estimated",
+          "sourceIds": [
+            "bengkel-komunitas"
+          ],
+          "note": "Otomatis konvensional 4-speed lebih boros di kemacetan padat."
+        },
+        "marketPrice": {
+          "value": {
+            "min": 122000000,
+            "max": 172000000
+          },
+          "status": "estimated",
+          "sourceIds": [
+            "pasar-id"
+          ],
+          "note": "Kisaran iklan Jawa Timur & Jabodetabek untuk tipe G A/T."
+        }
+      },
+      {
+        "id": "1-5-veloz-at",
+        "name": "1.5 Veloz A/T",
+        "transmission": "automatic",
+        "transmissionLabel": "4-speed otomatis",
+        "engineCc": {
+          "value": 1496,
+          "status": "verified",
+          "sourceIds": [
+            "toyota-astra"
+          ],
+          "note": "Mesin 2NR-VE 4-silinder DOHC Dual VVT-i."
+        },
+        "fuel": "bensin",
+        "powerPs": {
+          "value": 106,
+          "status": "verified",
+          "sourceIds": [
+            "toyota-astra"
+          ]
+        },
+        "fuelEconomy": {
+          "value": {
+            "min": 9,
+            "max": 12
+          },
+          "status": "estimated",
+          "sourceIds": [
+            "bengkel-komunitas"
+          ]
+        },
+        "marketPrice": {
+          "value": {
+            "min": 140000000,
+            "max": 190000000
+          },
+          "status": "estimated",
+          "sourceIds": [
+            "pasar-id"
+          ],
+          "note": "Varian tertinggi; tahun 2019–2021 berada di batas atas."
+        }
+      }
+    ],
+    "pros": [
+      {
+        "title": "Suku cadang melimpah dan mudah dirawat",
+        "detail": "Hampir semua bengkel umum paham konstruksinya, serta pilihan suku cadang orisinal hingga aftermarket sangat banyak."
+      },
+      {
+        "title": "Penggerak roda belakang (RWD) tangguh di tanjakan",
+        "detail": "Distribusi traksi tetap kuat saat mobil diisi penuh penumpang dan barang melewati tanjakan curam."
+      },
+      {
+        "title": "Harga jual kembali stabil",
+        "detail": "Permintaan pasar bekas sangat tinggi di berbagai daerah, sehingga mudah dilepas kembali."
+      }
+    ],
+    "cons": [
+      {
+        "title": "Suspensi terasa memantul (limbung)",
+        "detail": "Saat kabin hanya diisi satu atau dua orang di jalan bergelombang, guncangan cukup terasa."
+      },
+      {
+        "title": "Konsumsi BBM matic di kemacetan cukup boros",
+        "detail": "Transmisi otomatis 4-percepatan konvensional menahan putaran mesin lebih tinggi di lalu lintas padat."
+      },
+      {
+        "title": "Banyak unit bekas pemakaian berat",
+        "detail": "Karena sering dipakai operasional atau taksi daring, pembeli wajib teliti mencocokkan kilometer dengan keausan fisik."
+      }
+    ],
+    "problems": [
+      {
+        "id": "avanza-rack-steer",
+        "component": "Rack steer (Electric Power Steering)",
+        "impact": "serius",
+        "symptoms": "Bunyi gluduk atau tek-tek dari kolong depan saat melewati jalan keriting, serta setir terasa agak oblak.",
+        "cause": "Bushing rack steer aus akibat sering menghantam lubang atau usia pakai tinggi.",
+        "howToCheck": "Belokkan setir kiri-kanan saat berjalan pelan di jalan tidak rata dengan audio mati. Rasakan jarak bebas setir.",
+        "repairCost": {
+          "value": {
+            "min": 1200000,
+            "max": 3800000
+          },
+          "status": "estimated",
+          "sourceIds": [
+            "bengkel-komunitas"
+          ],
+          "note": "Servis rekondisi bushing lebih terjangkau; ganti assy orisinal di batas atas."
+        },
+        "sourceIds": [
+          "bengkel-komunitas"
+        ],
+        "checklistItemId": "avanza-f-rack"
+      },
+      {
+        "id": "avanza-gardan-kopel",
+        "component": "Kopel & gardan belakang (dengung)",
+        "impact": "biaya",
+        "symptoms": "Bunyi dengung dari kolong belakang pada kecepatan 60–80 km/jam atau bunyi jedug saat lepas kopling/pindah ke D.",
+        "cause": "Cross joint kopel aus atau oli gardan jarang diganti.",
+        "howToCheck": "Pacu mobil stabil di 60–80 km/jam saat test drive dan dengarkan suara dengung dari bawah kursi baris kedua.",
+        "repairCost": {
+          "value": {
+            "min": 600000,
+            "max": 3000000
+          },
+          "status": "estimated",
+          "sourceIds": [
+            "bengkel-komunitas"
+          ],
+          "note": "Ganti cross joint ringan; perbaikan gigi gardan lebih mahal."
+        },
+        "sourceIds": [
+          "bengkel-komunitas"
+        ],
+        "checklistItemId": "avanza-f-gardan"
+      },
+      {
+        "id": "avanza-ac-belakang",
+        "component": "Evaporator AC & double blower",
+        "impact": "ringan",
+        "symptoms": "Hembusan AC kurang dingin atau keluar bau asam saat pertama dinyalakan.",
+        "cause": "Debu menumpuk di evaporator karena filter kabin jarang diganti.",
+        "howToCheck": "Nyalakan AC depan dan double blower di plafon selama 10 menit saat mobil diam di bawah terik.",
+        "repairCost": {
+          "value": {
+            "min": 600000,
+            "max": 1800000
+          },
+          "status": "estimated",
+          "sourceIds": [
+            "bengkel-komunitas"
+          ]
+        },
+        "sourceIds": [
+          "bengkel-komunitas"
+        ]
+      }
+    ],
+    "ownership": {
+      "annualTax": {
+        "value": {
+          "min": 2100000,
+          "max": 3300000
+        },
+        "status": "estimated",
+        "sourceIds": [
+          "bapenda-jatim"
+        ],
+        "note": "Perkiraan PKB tahunan Jawa Timur kepemilikan pertama, tergantung tahun & tipe."
+      },
+      "serviceCostPerYear": {
+        "value": {
+          "min": 1800000,
+          "max": 3200000
+        },
+        "status": "estimated",
+        "sourceIds": [
+          "bengkel-komunitas"
+        ],
+        "note": "2 kali servis berkala per tahun (oli mesin, filter, pengecekan rem) di bengkel umum/spesialis."
+      },
+      "parts": [
+        {
+          "label": "Kampas rem depan (set)",
+          "cost": {
+            "value": {
+              "min": 350000,
+              "max": 650000
+            },
+            "status": "estimated",
+            "sourceIds": [
+              "bengkel-komunitas"
+            ]
+          },
+          "per": "kejadian",
+          "hint": "Umumnya setiap 30.000–40.000 km."
+        },
+        {
+          "label": "Aki kering / MF",
+          "cost": {
+            "value": {
+              "min": 750000,
+              "max": 1150000
+            },
+            "status": "estimated",
+            "sourceIds": [
+              "bengkel-komunitas"
+            ]
+          },
+          "per": "kejadian",
+          "hint": "Rata-rata usia pakai 2–3 tahun."
+        },
+        {
+          "label": "4 buah ban ukuran standar (R14/R15)",
+          "cost": {
+            "value": {
+              "min": 2400000,
+              "max": 3600000
+            },
+            "status": "estimated",
+            "sourceIds": [
+              "bengkel-komunitas"
+            ]
+          },
+          "per": "kejadian"
+        }
+      ]
+    },
+    "verdict": {
+      "suitableFor": [
+        "Keluarga yang membutuhkan 7 kursi sejati dengan biaya perawatan terukur",
+        "Pembeli di daerah luar kota besar atau jalur bertanjakan",
+        "Pengguna yang mengutamakan kemudahan mencari bengkel dan suku cadang"
+      ],
+      "notSuitableFor": [
+        "Pembeli yang mencari bantingan empuk dan kabin senyap setara sedan/MPV kelas atas",
+        "Komuter rute macet berat yang mengejar efisiensi BBM maksimal di transmisi otomatis"
+      ],
+      "strengths": [
+        "Mesin Dual VVT-i bandel",
+        "Penggerak RWD kuat menanjak",
+        "Suku cadang sangat mudah"
+      ],
+      "mainRisks": [
+        "Unit bekas capek (eks operasional/taksi online) dengan odometer putaran",
+        "Rack steer bunyi pada unit berjarak tempuh tinggi"
+      ],
+      "mustCheck": [
+        "Kesesuaian angka odometer dengan keausan setir/pedal & buku servis",
+        "Bunyi rack steer di jalan keriting",
+        "Suara dengung gardan pada kecepatan 60–80 km/jam"
+      ]
+    },
+    "goodFor": [
+      "kabin-luas",
+      "perawatan-murah",
+      "perjalanan-jauh"
+    ],
+    "checklistFocus": [
+      {
+        "id": "avanza-f-rack",
+        "category": "kaki-kaki",
+        "title": "Bunyi rack steer depan di jalan tidak rata",
+        "how": [
+          "Matikan audio dan lewati jalan paving atau berbatu dengan kecepatan 15–25 km/jam.",
+          "Dengarkan bunyi ketukan logam dari bawah kolom setir."
+        ],
+        "ifProblem": "Rack steer yang aus memengaruhi presisi kemudi. Minta estimasi bengkel kaki-kaki sebelum negosiasi akhir.",
+        "modelSpecific": true
+      },
+      {
+        "id": "avanza-f-gardan",
+        "category": "transmisi",
+        "title": "Bunyi dengung gardan & hentakan kopel belakang",
+        "how": [
+          "Saat pindah dari N ke D (atau lepas kopling), perhatikan apakah ada bunyi 'klontang' dari bawah.",
+          "Jalankan mobil di 60–80 km/jam dan dengarkan apakah ada dengung konstan dari belakang."
+        ],
+        "ifProblem": "Cross joint kopel atau gardan perlu diservis. Pastikan diperiksa di atas lift bengkel.",
+        "modelSpecific": true
+      }
+    ],
+    "sources": [
+      {
+        "id": "toyota-astra",
+        "title": "Arsip Brosur & Spesifikasi Resmi PT Toyota-Astra Motor",
+        "publisher": "Toyota-Astra Motor / Auto2000",
+        "url": "https://www.toyota.astra.co.id",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "pasar-id",
+        "title": "Kompilasi Kisaran Iklan Mobil Bekas Indonesia (OLX, Mobil123, GridOto)",
+        "publisher": "Riset Pasar Kawan Mobil",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "bengkel-komunitas",
+        "title": "Rujukan Estimasi Servis Bengkel Umum, Spesialis & Komunitas Pemilik Indonesia",
+        "publisher": "Kompilasi Bengkel & Forum Pemilik",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "bapenda-jatim",
+        "title": "Perkiraan PKB Kendaraan Pertama Pribadi (Non-Progresif) Provinsi Jawa Timur",
+        "publisher": "Rujukan Info NJKB/PKB Bapenda Jatim",
+        "accessed": "2026-12-12"
+      }
+    ]
+  },
+  {
+    "slug": "daihatsu-xenia-2015-2021",
+    "brand": "Daihatsu",
+    "model": "Xenia",
+    "generation": "Great New / Grand New RWD",
+    "yearStart": 2015,
+    "yearEnd": 2021,
+    "body": "mpv",
+    "seats": {
+      "value": 7,
+      "status": "verified",
+      "sourceIds": [
+        "adm"
+      ]
+    },
+    "summary": "Saudara kembar Toyota Avanza dari lini perakitan yang sama dengan harga pasar bekas lebih terjangkau sekitar Rp10–15 juta pada tahun setara. Sejak Agustus 2015 sudah memakai mesin 1.3L Dual VVT-i 4-silinder. Cocok bagi keluarga yang mengejar fungsi 7 kursi dengan dana lebih hemat.",
+    "variants": [
+      {
+        "id": "1-3-x-mt",
+        "name": "1.3 X M/T",
+        "transmission": "manual",
+        "transmissionLabel": "5-speed manual",
+        "engineCc": {
+          "value": 1329,
+          "status": "verified",
+          "sourceIds": [
+            "adm"
+          ],
+          "note": "Mesin 1NR-VE 4-silinder DOHC Dual VVT-i."
+        },
+        "fuel": "bensin",
+        "powerPs": {
+          "value": 97,
+          "status": "verified",
+          "sourceIds": [
+            "adm"
+          ],
+          "note": "Tertulis 97 PS pada brosur resmi Great New Xenia 1.3."
+        },
+        "fuelEconomy": {
+          "value": {
+            "min": 11,
+            "max": 14
+          },
+          "status": "estimated",
+          "sourceIds": [
+            "bengkel-komunitas"
+          ]
+        },
+        "marketPrice": {
+          "value": {
+            "min": 105000000,
+            "max": 148000000
+          },
+          "status": "estimated",
+          "sourceIds": [
+            "pasar-id"
+          ]
+        }
+      },
+      {
+        "id": "1-3-r-at",
+        "name": "1.3 R A/T",
+        "transmission": "automatic",
+        "transmissionLabel": "4-speed otomatis",
+        "engineCc": {
+          "value": 1329,
+          "status": "verified",
+          "sourceIds": [
+            "adm"
+          ]
+        },
+        "fuel": "bensin",
+        "powerPs": {
+          "value": 97,
+          "status": "verified",
+          "sourceIds": [
+            "adm"
+          ]
+        },
+        "fuelEconomy": {
+          "value": {
+            "min": 9,
+            "max": 12
+          },
+          "status": "estimated",
+          "sourceIds": [
+            "bengkel-komunitas"
+          ]
+        },
+        "marketPrice": {
+          "value": {
+            "min": 112000000,
+            "max": 158000000
+          },
+          "status": "estimated",
+          "sourceIds": [
+            "pasar-id"
+          ]
+        }
+      },
+      {
+        "id": "1-5-r-deluxe-at",
+        "name": "1.5 R Deluxe A/T (2019–2021)",
+        "transmission": "automatic",
+        "transmissionLabel": "4-speed otomatis",
+        "engineCc": {
+          "value": 1496,
+          "status": "verified",
+          "sourceIds": [
+            "adm"
+          ],
+          "note": "Mesin 2NR-VE hadir pada Grand New Xenia 2019."
+        },
+        "fuel": "bensin",
+        "powerPs": {
+          "value": 104,
+          "status": "verified",
+          "sourceIds": [
+            "adm"
+          ]
+        },
+        "fuelEconomy": {
+          "value": {
+            "min": 9,
+            "max": 12
+          },
+          "status": "estimated",
+          "sourceIds": [
+            "bengkel-komunitas"
+          ]
+        },
+        "marketPrice": {
+          "value": {
+            "min": 138000000,
+            "max": 172000000
+          },
+          "status": "estimated",
+          "sourceIds": [
+            "pasar-id"
+          ]
+        }
+      }
+    ],
+    "pros": [
+      {
+        "title": "Harga beli lebih ekonomis dari Avanza tahun setara",
+        "detail": "Dengan basis mesin 1NR-VE dan sasis yang identik, pembeli mendapatkan fungsi serupa dengan modal awal lebih rendah."
+      },
+      {
+        "title": "Perawatan dan suku cadang saling berbagi dengan Avanza",
+        "detail": "Komponen mekanis utama sama mudahnya didapat di toko suku cadang seluruh Indonesia."
+      },
+      {
+        "title": "Sudah tidak ada varian 3-silinder 1.0L di generasi 2016 ke atas",
+        "detail": "Sejak facelift akhir 2016 varian 1.0L dihentikan, sehingga getaran mesin 1.3L jauh lebih halus."
+      }
+    ],
+    "cons": [
+      {
+        "title": "Fitur keselamatan tipe bawah sangat mendasar",
+        "detail": "Rem ABS hanya tersedia di varian tertentu (seperti R Deluxe / 1.5), jadi periksa kelengkapan tiap tipe."
+      },
+      {
+        "title": "Peredaman kabin tipis",
+        "detail": "Suara ban dan dengung mesin di putaran atas terdengar jelas di dalam kabin."
+      },
+      {
+        "title": "Risiko unit bekas sewa atau taksi daring",
+        "detail": "Harga barunya yang ekonomis membuat model ini banyak dipakai armada rental."
+      }
+    ],
+    "problems": [
+      {
+        "id": "xenia-rack-steer",
+        "component": "Rack steer EPS",
+        "impact": "serius",
+        "symptoms": "Bunyi ketukan di bagian kolong kemudi saat melintas jalan berbatu.",
+        "cause": "Keausan bushing rack steer yang identik dengan keluhan umum Avanza seangkatan.",
+        "howToCheck": "Goyangkan setir kiri-kanan dan uji jalan pelan di permukaan tidak rata.",
+        "repairCost": {
+          "value": {
+            "min": 1200000,
+            "max": 3500000
+          },
+          "status": "estimated",
+          "sourceIds": [
+            "bengkel-komunitas"
+          ]
+        },
+        "sourceIds": [
+          "bengkel-komunitas"
+        ],
+        "checklistItemId": "xenia-f-rack"
+      },
+      {
+        "id": "xenia-kopling",
+        "component": "Kampas kopling & dekrup (varian manual)",
+        "impact": "ringan",
+        "symptoms": "Pedal kopling keras dan posisi angkat kopling sudah terlalu tinggi.",
+        "cause": "Pemakaian intensif di kemacetan atau bekas armada operasional.",
+        "howToCheck": "Injak pedal kopling saat mesin mati dan rasakan titik gigitnya saat mulai jalan di gigi 1.",
+        "repairCost": {
+          "value": {
+            "min": 1200000,
+            "max": 2200000
+          },
+          "status": "estimated",
+          "sourceIds": [
+            "bengkel-komunitas"
+          ]
+        },
+        "sourceIds": [
+          "bengkel-komunitas"
+        ],
+        "checklistItemId": "xenia-f-clutch"
+      }
+    ],
+    "ownership": {
+      "annualTax": {
+        "value": {
+          "min": 1800000,
+          "max": 2900000
+        },
+        "status": "estimated",
+        "sourceIds": [
+          "bapenda-jatim"
+        ],
+        "note": "Perkiraan PKB tahunan Jawa Timur kepemilikan pertama."
+      },
+      "serviceCostPerYear": {
+        "value": {
+          "min": 1700000,
+          "max": 3000000
+        },
+        "status": "estimated",
+        "sourceIds": [
+          "bengkel-komunitas"
+        ]
+      },
+      "parts": [
+        {
+          "label": "Kampas rem depan (set)",
+          "cost": {
+            "value": {
+              "min": 300000,
+              "max": 600000
+            },
+            "status": "estimated",
+            "sourceIds": [
+              "bengkel-komunitas"
+            ]
+          },
+          "per": "kejadian"
+        },
+        {
+          "label": "Paket kopling set (manual)",
+          "cost": {
+            "value": {
+              "min": 1100000,
+              "max": 1900000
+            },
+            "status": "estimated",
+            "sourceIds": [
+              "bengkel-komunitas"
+            ]
+          },
+          "per": "kejadian"
+        },
+        {
+          "label": "4 buah ban R14",
+          "cost": {
+            "value": {
+              "min": 2200000,
+              "max": 3200000
+            },
+            "status": "estimated",
+            "sourceIds": [
+              "bengkel-komunitas"
+            ]
+          },
+          "per": "kejadian"
+        }
+      ]
+    },
+    "verdict": {
+      "suitableFor": [
+        "Keluarga yang menginginkan basis mekanis Avanza dengan budget Rp10–15 juta lebih hemat",
+        "Pembeli yang memprioritaskan biaya pajak dan perawatan serendah mungkin untuk MPV 7 kursi"
+      ],
+      "notSuitableFor": [
+        "Pembeli yang mengutamakan kelengkapan fitur keselamatan aktif pada tipe standar",
+        "Pengguna yang sensitif terhadap kebisingan kabin di jalan tol"
+      ],
+      "strengths": [
+        "Nilai beli terhadap fungsi tinggi",
+        "Suku cadang sangat murah",
+        "Penggerak RWD bandel"
+      ],
+      "mainRisks": [
+        "Unit eks rental/taksi online tanpa riwayat perawatan jelas",
+        "Rack steer aus"
+      ],
+      "mustCheck": [
+        "Riwayat kepemilikan di BPKB (pribadi vs eks perusahaan/rental)",
+        "Bunyi rack steer depan",
+        "Berat pedal kopling pada varian manual"
+      ]
+    },
+    "goodFor": [
+      "kabin-luas",
+      "perawatan-murah"
+    ],
+    "checklistFocus": [
+      {
+        "id": "xenia-f-rack",
+        "category": "kaki-kaki",
+        "title": "Bunyi rack steer EPS di jalan rusak",
+        "how": [
+          "Jalankan mobil pelan di jalan tidak rata tanpa menyalakan radio.",
+          "Rasakan getaran atau bunyi tek-tek pada batang setir."
+        ],
+        "ifProblem": "Perlu servis bushing atau penggantian rack steer di bengkel spesialis.",
+        "modelSpecific": true
+      },
+      {
+        "id": "xenia-f-clutch",
+        "category": "transmisi",
+        "title": "Kekerasan pedal kopling & riwayat eks operasional",
+        "how": [
+          "Tekan pedal kopling berulang kali; bandingkan dengan keausan karet pedal dan kulit setir.",
+          "Periksa di BPKB apakah pernah atas nama PT/perusahaan rental."
+        ],
+        "ifProblem": "Unit eks operasional berat biasanya membutuhkan peremajaan kopling dan kaki-kaki sekaligus.",
+        "modelSpecific": true
+      }
+    ],
+    "sources": [
+      {
+        "id": "adm",
+        "title": "Arsip Spesifikasi PT Astra Daihatsu Motor",
+        "publisher": "Astra Daihatsu Motor",
+        "url": "https://daihatsu.co.id",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "pasar-id",
+        "title": "Kompilasi Kisaran Iklan Mobil Bekas Indonesia (OLX, Mobil123, GridOto)",
+        "publisher": "Riset Pasar Kawan Mobil",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "bengkel-komunitas",
+        "title": "Rujukan Estimasi Servis Bengkel Umum, Spesialis & Komunitas Pemilik Indonesia",
+        "publisher": "Kompilasi Bengkel & Forum Pemilik",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "bapenda-jatim",
+        "title": "Perkiraan PKB Kendaraan Pertama Pribadi (Non-Progresif) Provinsi Jawa Timur",
+        "publisher": "Rujukan Info NJKB/PKB Bapenda Jatim",
+        "accessed": "2026-12-12"
+      }
+    ]
+  },
+  {
+    "slug": "honda-jazz-gk5-2014-2021",
+    "brand": "Honda",
+    "model": "Jazz",
+    "generation": "GK5 (Generasi ke-3)",
+    "yearStart": 2014,
+    "yearEnd": 2021,
+    "body": "hatchback",
+    "seats": {
+      "value": 5,
+      "status": "verified",
+      "sourceIds": [
+        "hpm"
+      ]
+    },
+    "summary": "Hatchback 1.5L bertenaga dengan ruang kabin dan pelipatan kursi (Ultra Seat) paling praktis di kelasnya. Karena sudah berhenti diproduksi di Indonesia sejak 2021, harga bekasnya bertahan tinggi. Pembeli wajib teliti memeriksa kesehatan transmisi CVT dan kolong mobil.",
+    "variants": [
+      {
+        "id": "1-5-s-mt",
+        "name": "1.5 S M/T",
+        "transmission": "manual",
+        "transmissionLabel": "5-speed manual",
+        "engineCc": {
+          "value": 1497,
+          "status": "verified",
+          "sourceIds": [
+            "hpm"
+          ],
+          "note": "Mesin L15Z1 1.5L SOHC i-VTEC."
+        },
+        "fuel": "bensin",
+        "powerPs": {
+          "value": 120,
+          "status": "verified",
+          "sourceIds": [
+            "hpm"
+          ]
+        },
+        "fuelEconomy": {
+          "value": {
+            "min": 12,
+            "max": 16
+          },
+          "status": "estimated",
+          "sourceIds": [
+            "bengkel-komunitas"
+          ]
+        },
+        "marketPrice": {
+          "value": {
+            "min": 142000000,
+            "max": 195000000
+          },
+          "status": "estimated",
+          "sourceIds": [
+            "pasar-id"
+          ]
+        }
+      },
+      {
+        "id": "1-5-s-cvt",
+        "name": "1.5 S CVT",
+        "transmission": "automatic",
+        "transmissionLabel": "CVT Earth Dreams",
+        "engineCc": {
+          "value": 1497,
+          "status": "verified",
+          "sourceIds": [
+            "hpm"
+          ]
+        },
+        "fuel": "bensin",
+        "powerPs": {
+          "value": 120,
+          "status": "verified",
+          "sourceIds": [
+            "hpm"
+          ]
+        },
+        "fuelEconomy": {
+          "value": {
+            "min": 11,
+            "max": 15
+          },
+          "status": "estimated",
+          "sourceIds": [
+            "bengkel-komunitas"
+          ]
+        },
+        "marketPrice": {
+          "value": {
+            "min": 148000000,
+            "max": 205000000
+          },
+          "status": "estimated",
+          "sourceIds": [
+            "pasar-id"
+          ]
+        }
+      },
+      {
+        "id": "1-5-rs-cvt",
+        "name": "1.5 RS CVT",
+        "transmission": "automatic",
+        "transmissionLabel": "CVT dengan Paddle Shift",
+        "engineCc": {
+          "value": 1497,
+          "status": "verified",
+          "sourceIds": [
+            "hpm"
+          ]
+        },
+        "fuel": "bensin",
+        "powerPs": {
+          "value": 120,
+          "status": "verified",
+          "sourceIds": [
+            "hpm"
+          ]
+        },
+        "fuelEconomy": {
+          "value": {
+            "min": 11,
+            "max": 15
+          },
+          "status": "estimated",
+          "sourceIds": [
+            "bengkel-komunitas"
+          ]
+        },
+        "marketPrice": {
+          "value": {
+            "min": 165000000,
+            "max": 255000000
+          },
+          "status": "estimated",
+          "sourceIds": [
+            "pasar-id"
+          ],
+          "note": "Unit facelift 2018–2021 kondisi orisinal dijual sangat tinggi di pasaran."
+        }
+      }
+    ],
+    "pros": [
+      {
+        "title": "Kabin paling fleksibel di kelas hatchback",
+        "detail": "Fitur Ultra Seat pada tipe RS memungkinkan jok belakang dilipat rata lantai atau diangkat vertikal untuk barang tinggi."
+      },
+      {
+        "title": "Tenaga 120 PS responsif namun tetap efisien",
+        "detail": "Enak dikendarai di dalam kota maupun saat menyalip di jalan tol."
+      },
+      {
+        "title": "Depresiasi harga sangat lambat",
+        "detail": "Statusnya yang populer membuat nilai jual kembali tetap kuat."
+      }
+    ],
+    "cons": [
+      {
+        "title": "Harga bekas relatif mahal dibanding tahun mudanya pesaing",
+        "detail": "Dengan dana Jazz RS 2018, pembeli sudah bisa mendapatkan mobil baru atau MPV tahun jauh lebih muda."
+      },
+      {
+        "title": "Ground clearance rendah (135 mm)",
+        "detail": "Bumper depan dan kolong mudah mentok polisi tidur tinggi atau jalan rusak, terutama pada tipe RS ber-bodykit."
+      },
+      {
+        "title": "Banyak unit bekas modifikasi berat",
+        "detail": "Populer di kalangan anak muda; berhati-hatilah terhadap bekas ubahan knalpot, suspensi ceper, atau remapping."
+      }
+    ],
+    "problems": [
+      {
+        "id": "jazz-cvt",
+        "component": "Transmisi CVT (sabuk baja / flywheel)",
+        "impact": "serius",
+        "symptoms": "Getaran berlebih (judder) saat mulai jalan dari diam, dengung keras, atau indikator D berkedip.",
+        "cause": "Telat mengganti oli CVT (HCF-2) atau sering dipaksa berakselerasi kasar dari posisi berhenti.",
+        "howToCheck": "Uji saat mesin sudah mencapai suhu kerja: lepas rem perlahan di posisi D pada tanjakan ringan, rasakan getaran atau slip.",
+        "repairCost": {
+          "value": {
+            "min": 6000000,
+            "max": 18000000
+          },
+          "status": "estimated",
+          "sourceIds": [
+            "bengkel-komunitas"
+          ],
+          "note": "Overhaul/ganti sabuk baja CVT cukup mahal; wajib dicek ke bengkel spesialis."
+        },
+        "sourceIds": [
+          "bengkel-komunitas"
+        ],
+        "checklistItemId": "jazz-f-cvt"
+      },
+      {
+        "id": "jazz-rack-kaki",
+        "component": "Rack steer & link stabilizer depan",
+        "impact": "biaya",
+        "symptoms": "Bunyi gluduk di roda depan ketika melewati sambungan aspal atau jalan paving.",
+        "cause": "Karakter suspensi agak tegas ditambah pemakaian velg besar non-standar mempercepat keausan bushing.",
+        "howToCheck": "Periksa apakah velg dan per masih standar, lalu dengarkan bunyi kolong depan saat test drive.",
+        "repairCost": {
+          "value": {
+            "min": 1500000,
+            "max": 4500000
+          },
+          "status": "estimated",
+          "sourceIds": [
+            "bengkel-komunitas"
+          ]
+        },
+        "sourceIds": [
+          "bengkel-komunitas"
+        ],
+        "checklistItemId": "jazz-f-modif"
+      },
+      {
+        "id": "jazz-ac-motor",
+        "component": "Kompresor & motor fan AC",
+        "impact": "biaya",
+        "symptoms": "AC tiba-tiba hanya keluar angin saat macet siang hari.",
+        "cause": "Magnetic clutch kompresor atau motor extra fan melemah seiring jam kerja.",
+        "howToCheck": "Biarkan AC menyala 10–15 menit saat mobil berhenti; pastikan kipas radiator berputar kencang dan hembusan tetap dingin.",
+        "repairCost": {
+          "value": {
+            "min": 1200000,
+            "max": 4200000
+          },
+          "status": "estimated",
+          "sourceIds": [
+            "bengkel-komunitas"
+          ]
+        },
+        "sourceIds": [
+          "bengkel-komunitas"
+        ]
+      }
+    ],
+    "ownership": {
+      "annualTax": {
+        "value": {
+          "min": 2600000,
+          "max": 4200000
+        },
+        "status": "estimated",
+        "sourceIds": [
+          "bapenda-jatim"
+        ],
+        "note": "Perkiraan PKB Jawa Timur kepemilikan pertama, tergantung tahun 2014–2021."
+      },
+      "serviceCostPerYear": {
+        "value": {
+          "min": 2400000,
+          "max": 4000000
+        },
+        "status": "estimated",
+        "sourceIds": [
+          "bengkel-komunitas"
+        ],
+        "note": "Termasuk penggantian berkala oli CVT HCF-2 sesuai jadwal."
+      },
+      "parts": [
+        {
+          "label": "Oli transmisi CVT HCF-2",
+          "cost": {
+            "value": {
+              "min": 550000,
+              "max": 900000
+            },
+            "status": "estimated",
+            "sourceIds": [
+              "bengkel-komunitas"
+            ]
+          },
+          "per": "kejadian",
+          "hint": "Disarankan setiap 20.000–40.000 km."
+        },
+        {
+          "label": "Kampas rem depan",
+          "cost": {
+            "value": {
+              "min": 450000,
+              "max": 850000
+            },
+            "status": "estimated",
+            "sourceIds": [
+              "bengkel-komunitas"
+            ]
+          },
+          "per": "kejadian"
+        },
+        {
+          "label": "4 buah ban R16 (tipe RS)",
+          "cost": {
+            "value": {
+              "min": 3200000,
+              "max": 4800000
+            },
+            "status": "estimated",
+            "sourceIds": [
+              "bengkel-komunitas"
+            ]
+          },
+          "per": "kejadian"
+        }
+      ]
+    },
+    "verdict": {
+      "suitableFor": [
+        "Pasangan muda atau komuter perkotaan yang menginginkan hatchback praktis, bertenaga, dan kabinnya lega",
+        "Pembeli yang mengutamakan posisi mengemudi ergonomis serta nilai jual kembali kuat"
+      ],
+      "notSuitableFor": [
+        "Keluarga yang rutin membawa lebih dari 5 penumpang",
+        "Pengguna di wilayah dengan banyak jalan berlubang dalam atau polisi tidur ekstrem"
+      ],
+      "strengths": [
+        "Kabin fleksibel (Ultra Seat)",
+        "Performa 120 PS lincah",
+        "Harga bekas kuat"
+      ],
+      "mainRisks": [
+        "Kerusakan CVT akibat telat ganti oli HCF-2",
+        "Unit bekas modifikasi ekstrem yang dikembalikan tampak standar"
+      ],
+      "mustCheck": [
+        "Bukti rutin ganti oli CVT HCF-2",
+        "Kondisi kolong & bumper bawah dari bekas benturan keras",
+        "Keorisinalan suspensi, kabel kelistrikan, dan knalpot"
+      ]
+    },
+    "goodFor": [
+      "kota",
+      "irit"
+    ],
+    "checklistFocus": [
+      {
+        "id": "jazz-f-cvt",
+        "category": "transmisi",
+        "title": "Gejala getar (judder) atau dengung pada CVT",
+        "how": [
+          "Pastikan oli yang tercatat di nota servis adalah spesifikasi HCF-2.",
+          "Saat mesin panas, tahan di D pada tanjakan halus lalu lepas rem perlahan; perhatikan getaran berlebih."
+        ],
+        "ifProblem": "Indikasi keausan pulley/belt atau flywheel CVT. Biayanya besar, wajib bawa ke bengkel resmi/spesialis Honda.",
+        "modelSpecific": true
+      },
+      {
+        "id": "jazz-f-modif",
+        "category": "kaki-kaki",
+        "title": "Bekas modifikasi suspensi ceper & gesekan kolong bawah",
+        "how": [
+          "Intip kolong bawah untuk melihat bekas gesekan parah di karter mesin dan dudukan per.",
+          "Tanyakan apakah per, shockbreaker, dan knalpot pernah diganti non-standar."
+        ],
+        "ifProblem": "Bekas ceper ekstrem sering meninggalkan kerusakan di rack steer, bushing arm, dan dudukan bumper.",
+        "modelSpecific": true
+      }
+    ],
+    "sources": [
+      {
+        "id": "hpm",
+        "title": "Spesifikasi Resmi Produk PT Honda Prospect Motor",
+        "publisher": "Honda Indonesia",
+        "url": "https://www.honda-indonesia.com",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "pasar-id",
+        "title": "Kompilasi Kisaran Iklan Mobil Bekas Indonesia (OLX, Mobil123, GridOto)",
+        "publisher": "Riset Pasar Kawan Mobil",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "bengkel-komunitas",
+        "title": "Rujukan Estimasi Servis Bengkel Umum, Spesialis & Komunitas Pemilik Indonesia",
+        "publisher": "Kompilasi Bengkel & Forum Pemilik",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "bapenda-jatim",
+        "title": "Perkiraan PKB Kendaraan Pertama Pribadi (Non-Progresif) Provinsi Jawa Timur",
+        "publisher": "Rujukan Info NJKB/PKB Bapenda Jatim",
+        "accessed": "2026-12-12"
+      }
+    ]
+  },
+  {
+    "slug": "honda-brio-satya-2018",
+    "brand": "Honda",
+    "model": "Brio Satya",
+    "generation": "Generasi ke-2 (DD1)",
+    "yearStart": 2018,
+    "yearEnd": null,
+    "body": "hatchback",
+    "seats": {
+      "value": 5,
+      "status": "verified",
+      "sourceIds": [
+        "hpm"
+      ]
+    },
+    "summary": "City car LCGC 4-silinder yang sangat irit, lincah di kemacetan, dan ruang kaki belakangnya jauh lebih manusiawi dibanding generasi pertama berpintu kaca. Pilihan rasional untuk mobil pertama di perkotaan, asalkan kapasitas bagasi bukan prioritas utama.",
+    "variants": [
+      {
+        "id": "1-2-e-mt",
+        "name": "1.2 Satya E M/T",
+        "transmission": "manual",
+        "transmissionLabel": "5-speed manual",
+        "engineCc": {
+          "value": 1199,
+          "status": "verified",
+          "sourceIds": [
+            "hpm"
+          ],
+          "note": "Mesin L12B 1.2L SOHC 4-silinder i-VTEC."
+        },
+        "fuel": "bensin",
+        "powerPs": {
+          "value": 90,
+          "status": "verified",
+          "sourceIds": [
+            "hpm"
+          ]
+        },
+        "fuelEconomy": {
+          "value": {
+            "min": 15,
+            "max": 19
+          },
+          "status": "estimated",
+          "sourceIds": [
+            "bengkel-komunitas"
+          ],
+          "note": "Sangat efisien untuk rute harian perkotaan dan antar-kota."
+        },
+        "marketPrice": {
+          "value": {
+            "min": 112000000,
+            "max": 152000000
+          },
+          "status": "estimated",
+          "sourceIds": [
+            "pasar-id"
+          ],
+          "note": "Rentang unit 2018 hingga 2023."
+        }
+      },
+      {
+        "id": "1-2-e-cvt",
+        "name": "1.2 Satya E CVT",
+        "transmission": "automatic",
+        "transmissionLabel": "CVT Earth Dreams",
+        "engineCc": {
+          "value": 1199,
+          "status": "verified",
+          "sourceIds": [
+            "hpm"
+          ]
+        },
+        "fuel": "bensin",
+        "powerPs": {
+          "value": 90,
+          "status": "verified",
+          "sourceIds": [
+            "hpm"
+          ]
+        },
+        "fuelEconomy": {
+          "value": {
+            "min": 14,
+            "max": 18
+          },
+          "status": "estimated",
+          "sourceIds": [
+            "bengkel-komunitas"
+          ]
+        },
+        "marketPrice": {
+          "value": {
+            "min": 125000000,
+            "max": 168000000
+          },
+          "status": "estimated",
+          "sourceIds": [
+            "pasar-id"
+          ]
+        }
+      }
+    ],
+    "pros": [
+      {
+        "title": "Mesin 4-silinder halus dan paling bertenaga di kelas LCGC 1.2L",
+        "detail": "Tenaga 90 PS tidak terasa ngos-ngosan saat masuk jalan tol dibanding LCGC 3-silinder."
+      },
+      {
+        "title": "Sangat irit BBM dan pajak tahunan ringan",
+        "detail": "Biaya operasional bulanan ramah untuk karyawan muda atau mahasiswa."
+      },
+      {
+        "title": "Mudah dikendarai dan diparkir",
+        "detail": "Dimensi ringkas dan visibilitas mudah dikuasai pengemudi pemula."
+      }
+    ],
+    "cons": [
+      {
+        "title": "Peredaman suara roda (road noise) tipis",
+        "detail": "Gemuruh ban di aspal kasar cukup masuk ke ruang kabin."
+      },
+      {
+        "title": "Bagasi tetap terbatas untuk perjalanan jauh berlima",
+        "detail": "Meski lebih besar dari Brio lama, ruang koper besar masih pas-pasan."
+      },
+      {
+        "title": "Harga bekas mepet dengan harga mobil baru jika tahunnya muda",
+        "detail": "Hitung selisihnya dengan teliti terutama jika membeli secara kredit."
+      }
+    ],
+    "problems": [
+      {
+        "id": "brio-rack-eps",
+        "component": "Bushing rack steer EPS",
+        "impact": "biaya",
+        "symptoms": "Bunyi kretek/gluduk kecil di bagian kolong depan saat lewat jalan paving.",
+        "cause": "Bushing plastik di dalam rumah rack steer aus.",
+        "howToCheck": "Belokkan setir di jalan tidak rata dengan kecepatan rendah sambil mematikan musik.",
+        "repairCost": {
+          "value": {
+            "min": 900000,
+            "max": 2800000
+          },
+          "status": "estimated",
+          "sourceIds": [
+            "bengkel-komunitas"
+          ]
+        },
+        "sourceIds": [
+          "bengkel-komunitas"
+        ],
+        "checklistItemId": "brio-f-rack"
+      },
+      {
+        "id": "brio-engine-mount",
+        "component": "Engine mounting kanan",
+        "impact": "ringan",
+        "symptoms": "Getaran mesin merambat ke setir dan dasbor saat posisi idle di D dengan AC menyala.",
+        "cause": "Karet peredam dudukan mesin amblas karena umur dan panas ruang mesin.",
+        "howToCheck": "Tahan rem di posisi D saat AC hidup; rasakan apakah setir bergetar tidak wajar.",
+        "repairCost": {
+          "value": {
+            "min": 800000,
+            "max": 1800000
+          },
+          "status": "estimated",
+          "sourceIds": [
+            "bengkel-komunitas"
+          ]
+        },
+        "sourceIds": [
+          "bengkel-komunitas"
+        ],
+        "checklistItemId": "brio-f-mount"
+      }
+    ],
+    "ownership": {
+      "annualTax": {
+        "value": {
+          "min": 1700000,
+          "max": 2500000
+        },
+        "status": "estimated",
+        "sourceIds": [
+          "bapenda-jatim"
+        ],
+        "note": "PKB Jawa Timur kepemilikan pertama."
+      },
+      "serviceCostPerYear": {
+        "value": {
+          "min": 1600000,
+          "max": 2800000
+        },
+        "status": "estimated",
+        "sourceIds": [
+          "bengkel-komunitas"
+        ]
+      },
+      "parts": [
+        {
+          "label": "Oli CVT HCF-2",
+          "cost": {
+            "value": {
+              "min": 500000,
+              "max": 850000
+            },
+            "status": "estimated",
+            "sourceIds": [
+              "bengkel-komunitas"
+            ]
+          },
+          "per": "kejadian"
+        },
+        {
+          "label": "Kampas rem depan",
+          "cost": {
+            "value": {
+              "min": 350000,
+              "max": 650000
+            },
+            "status": "estimated",
+            "sourceIds": [
+              "bengkel-komunitas"
+            ]
+          },
+          "per": "kejadian"
+        },
+        {
+          "label": "4 buah ban R14",
+          "cost": {
+            "value": {
+              "min": 2100000,
+              "max": 3000000
+            },
+            "status": "estimated",
+            "sourceIds": [
+              "bengkel-komunitas"
+            ]
+          },
+          "per": "kejadian"
+        }
+      ]
+    },
+    "verdict": {
+      "suitableFor": [
+        "Pembeli mobil pertama untuk aktivitas harian di kota",
+        "Pasangan muda atau keluarga kecil (2 dewasa + 1–2 anak) yang mengejar efisiensi biaya total"
+      ],
+      "notSuitableFor": [
+        "Keluarga yang rutin mudik membawa banyak barang atau lebih dari 4 orang dewasa",
+        "Pembeli kredit unit tahun sangat muda (bunga kredit bekas sering membuat total cicilan menyamai unit baru)"
+      ],
+      "strengths": [
+        "Sangat irit BBM",
+        "Mesin 4-silinder responsif",
+        "Mudah dijual kembali"
+      ],
+      "mainRisks": [
+        "Bunyi rack steer depan",
+        "Perawatan oli CVT terlewat pada unit tangan kedua"
+      ],
+      "mustCheck": [
+        "Riwayat penggantian oli CVT",
+        "Getaran engine mounting saat D + AC hidup",
+        "Bunyi kolong depan di jalan paving"
+      ]
+    },
+    "goodFor": [
+      "irit",
+      "kota",
+      "perawatan-murah"
+    ],
+    "checklistFocus": [
+      {
+        "id": "brio-f-rack",
+        "category": "kaki-kaki",
+        "title": "Bunyi bushing rack steer di jalan paving",
+        "how": [
+          "Kendarai pelan 15–20 km/jam di jalan konblok/paving.",
+          "Perhatikan bunyi ketukan halus di balik lingkar kemudi."
+        ],
+        "ifProblem": "Umum terjadi pada Brio; bisa direkondisi bushingnya dan dijadikan pengurang harga tawar.",
+        "modelSpecific": true
+      },
+      {
+        "id": "brio-f-mount",
+        "category": "mesin",
+        "title": "Getaran engine mounting saat diam (D + AC hidup)",
+        "how": [
+          "Injak rem kuat di posisi D (atau langsam pada manual) sambil menyalakan AC.",
+          "Lihat apakah karet engine mounting kanan sudah rapat/amblas."
+        ],
+        "ifProblem": "Engine mounting perlu diganti agar getaran tidak merusak komponen pendukung lain.",
+        "modelSpecific": true
+      }
+    ],
+    "sources": [
+      {
+        "id": "hpm",
+        "title": "Spesifikasi Resmi Produk PT Honda Prospect Motor",
+        "publisher": "Honda Indonesia",
+        "url": "https://www.honda-indonesia.com",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "pasar-id",
+        "title": "Kompilasi Kisaran Iklan Mobil Bekas Indonesia (OLX, Mobil123, GridOto)",
+        "publisher": "Riset Pasar Kawan Mobil",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "bengkel-komunitas",
+        "title": "Rujukan Estimasi Servis Bengkel Umum, Spesialis & Komunitas Pemilik Indonesia",
+        "publisher": "Kompilasi Bengkel & Forum Pemilik",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "bapenda-jatim",
+        "title": "Perkiraan PKB Kendaraan Pertama Pribadi (Non-Progresif) Provinsi Jawa Timur",
+        "publisher": "Rujukan Info NJKB/PKB Bapenda Jatim",
+        "accessed": "2026-12-12"
+      }
+    ]
+  },
+  {
+    "slug": "suzuki-ertiga-2018-2022",
+    "brand": "Suzuki",
+    "model": "All New Ertiga",
+    "generation": "Generasi ke-2 (K15B Non-Hybrid)",
+    "yearStart": 2018,
+    "yearEnd": 2022,
+    "body": "mpv",
+    "seats": {
+      "value": 7,
+      "status": "verified",
+      "sourceIds": [
+        "sis"
+      ]
+    },
+    "summary": "Low MPV berpenggerak roda depan (FWD) yang mengutamakan kenyamanan bantingan suspensi, keheningan kabin, dan efisiensi BBM mesin K15B. Karena depresiasi harga bekasnya agak lebih dalam dibanding Avanza/Xpander, pembeli justru mendapatkan nilai kenyamanan tinggi dengan harga lebih miring.",
+    "variants": [
+      {
+        "id": "1-5-gl-mt",
+        "name": "1.5 GL M/T",
+        "transmission": "manual",
+        "transmissionLabel": "5-speed manual",
+        "engineCc": {
+          "value": 1462,
+          "status": "verified",
+          "sourceIds": [
+            "sis"
+          ],
+          "note": "Mesin K15B 4-silinder DOHC VVT."
+        },
+        "fuel": "bensin",
+        "powerPs": {
+          "value": 105,
+          "status": "verified",
+          "sourceIds": [
+            "sis"
+          ],
+          "note": "104,7 PS pada 6.000 rpm (dibulatkan 105 PS)."
+        },
+        "fuelEconomy": {
+          "value": {
+            "min": 12,
+            "max": 16
+          },
+          "status": "estimated",
+          "sourceIds": [
+            "bengkel-komunitas"
+          ]
+        },
+        "marketPrice": {
+          "value": {
+            "min": 142000000,
+            "max": 175000000
+          },
+          "status": "estimated",
+          "sourceIds": [
+            "pasar-id"
+          ]
+        }
+      },
+      {
+        "id": "1-5-gx-at",
+        "name": "1.5 GX A/T",
+        "transmission": "automatic",
+        "transmissionLabel": "4-speed otomatis",
+        "engineCc": {
+          "value": 1462,
+          "status": "verified",
+          "sourceIds": [
+            "sis"
+          ]
+        },
+        "fuel": "bensin",
+        "powerPs": {
+          "value": 105,
+          "status": "verified",
+          "sourceIds": [
+            "sis"
+          ]
+        },
+        "fuelEconomy": {
+          "value": {
+            "min": 11,
+            "max": 14
+          },
+          "status": "estimated",
+          "sourceIds": [
+            "bengkel-komunitas"
+          ]
+        },
+        "marketPrice": {
+          "value": {
+            "min": 155000000,
+            "max": 195000000
+          },
+          "status": "estimated",
+          "sourceIds": [
+            "pasar-id"
+          ]
+        }
+      }
+    ],
+    "pros": [
+      {
+        "title": "Bantingan suspensi empuk dan kabin relatif kedap",
+        "detail": "Nyaman dipakai perjalanan keluarga tanpa rasa memantul berlebihan."
+      },
+      {
+        "title": "Mesin K15B irit dan transmisi matic konvensional awet",
+        "detail": "Masih memakai otomatis 4-percepatan torque converter yang tahan banting dan mudah dirawat."
+      },
+      {
+        "title": "Harga bekas ramah di kantong untuk tahun muda",
+        "detail": "Pada budget setara, Anda sering mendapat Ertiga yang 1–2 tahun lebih muda dibanding kompetitor utamanya."
+      }
+    ],
+    "cons": [
+      {
+        "title": "Ground clearance 180 mm kalah tinggi dari Xpander/Rush",
+        "detail": "Perlu lebih berhati-hati saat muatan penuh melewati jalan berlubang besar."
+      },
+      {
+        "title": "Ruang baris ketiga cukup, tapi bukan yang paling lapang",
+        "detail": "Lebih pas untuk anak-anak atau penumpang dewasa bertubuh sedang."
+      },
+      {
+        "title": "Jaringan bengkel resmi di kota kecil tidak serapat Toyota",
+        "detail": "Meski suku cadang fast-moving mudah dicari secara daring dan di kota besar."
+      }
+    ],
+    "problems": [
+      {
+        "id": "ertiga-rack-kaki",
+        "component": "Rack steer & tie rod depan",
+        "impact": "biaya",
+        "symptoms": "Bunyi gluduk halus di kolong depan ketika melintasi jalan berkerikil.",
+        "cause": "Beban penggerak roda depan (FWD) dan jalan bergelombang membuat bushing kemudi aus.",
+        "howToCheck": "Kendarai di jalan bergelombang tanpa audio, perhatikan ketukan di setir.",
+        "repairCost": {
+          "value": {
+            "min": 1200000,
+            "max": 3500000
+          },
+          "status": "estimated",
+          "sourceIds": [
+            "bengkel-komunitas"
+          ]
+        },
+        "sourceIds": [
+          "bengkel-komunitas"
+        ],
+        "checklistItemId": "ertiga-f-kaki"
+      },
+      {
+        "id": "ertiga-rem-getar",
+        "component": "Piringan cakram depan bergelombang",
+        "impact": "ringan",
+        "symptoms": "Setir bergetar saat mengerem dari kecepatan 80 km/jam ke atas.",
+        "cause": "Piringan cakram memuai/tidak rata akibat pengereman panas yang langsung terkena genangan air.",
+        "howToCheck": "Lakukan pengereman sedang dari kecepatan 60–80 km/jam di jalan aman saat test drive.",
+        "repairCost": {
+          "value": {
+            "min": 400000,
+            "max": 1400000
+          },
+          "status": "estimated",
+          "sourceIds": [
+            "bengkel-komunitas"
+          ],
+          "note": "Bubut cakram ringan atau ganti piringan baru."
+        },
+        "sourceIds": [
+          "bengkel-komunitas"
+        ]
+      }
+    ],
+    "ownership": {
+      "annualTax": {
+        "value": {
+          "min": 2300000,
+          "max": 3200000
+        },
+        "status": "estimated",
+        "sourceIds": [
+          "bapenda-jatim"
+        ]
+      },
+      "serviceCostPerYear": {
+        "value": {
+          "min": 1800000,
+          "max": 3200000
+        },
+        "status": "estimated",
+        "sourceIds": [
+          "bengkel-komunitas"
+        ]
+      },
+      "parts": [
+        {
+          "label": "Kampas rem depan SGP",
+          "cost": {
+            "value": {
+              "min": 350000,
+              "max": 650000
+            },
+            "status": "estimated",
+            "sourceIds": [
+              "bengkel-komunitas"
+            ]
+          },
+          "per": "kejadian"
+        },
+        {
+          "label": "Aki",
+          "cost": {
+            "value": {
+              "min": 800000,
+              "max": 1200000
+            },
+            "status": "estimated",
+            "sourceIds": [
+              "bengkel-komunitas"
+            ]
+          },
+          "per": "kejadian"
+        },
+        {
+          "label": "4 buah ban R15",
+          "cost": {
+            "value": {
+              "min": 2600000,
+              "max": 3800000
+            },
+            "status": "estimated",
+            "sourceIds": [
+              "bengkel-komunitas"
+            ]
+          },
+          "per": "kejadian"
+        }
+      ]
+    },
+    "verdict": {
+      "suitableFor": [
+        "Keluarga yang mengutamakan kenyamanan bantingan dan efisiensi BBM di jalan beraspal",
+        "Pembeli rasional yang ingin MPV tahun muda dengan harga beli wajar"
+      ],
+      "notSuitableFor": [
+        "Pemakaian rutin di medan perbukitan rusak berat dengan muatan penuh",
+        "Pembeli yang semata-mata mengejar gengsi merek"
+      ],
+      "strengths": [
+        "Kenyamanan kabin baik",
+        "Mesin K15B irit",
+        "Transmisi 4-AT awet"
+      ],
+      "mainRisks": [
+        "Kaki-kaki depan & bushing rack steer pada unit kilometer tinggi"
+      ],
+      "mustCheck": [
+        "Bunyi kaki-kaki depan di jalan keriting",
+        "Getaran setir saat pengereman kecepatan menengah",
+        "Fungsi pelipatan kursi & AC double blower"
+      ]
+    },
+    "goodFor": [
+      "irit",
+      "kabin-luas",
+      "perjalanan-jauh",
+      "perawatan-murah"
+    ],
+    "checklistFocus": [
+      {
+        "id": "ertiga-f-kaki",
+        "category": "kaki-kaki",
+        "title": "Kondisi kaki-kaki depan & getaran cakram saat pengereman",
+        "how": [
+          "Dengarkan bunyi kolong depan saat melintas polisi tidur.",
+          "Saat test drive 60–70 km/jam, injak rem perlahan dan rasakan apakah setir bergetar."
+        ],
+        "ifProblem": "Bushing kaki-kaki atau piringan cakram perlu peremajaan; gunakan sebagai dasar tawar harga.",
+        "modelSpecific": true
+      }
+    ],
+    "sources": [
+      {
+        "id": "sis",
+        "title": "Data Spesifikasi Teknis PT Suzuki Indomobil Sales",
+        "publisher": "Suzuki Indonesia",
+        "url": "https://www.suzuki.co.id",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "pasar-id",
+        "title": "Kompilasi Kisaran Iklan Mobil Bekas Indonesia (OLX, Mobil123, GridOto)",
+        "publisher": "Riset Pasar Kawan Mobil",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "bengkel-komunitas",
+        "title": "Rujukan Estimasi Servis Bengkel Umum, Spesialis & Komunitas Pemilik Indonesia",
+        "publisher": "Kompilasi Bengkel & Forum Pemilik",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "bapenda-jatim",
+        "title": "Perkiraan PKB Kendaraan Pertama Pribadi (Non-Progresif) Provinsi Jawa Timur",
+        "publisher": "Rujukan Info NJKB/PKB Bapenda Jatim",
+        "accessed": "2026-12-12"
+      }
+    ]
+  },
+  {
+    "slug": "mitsubishi-xpander-2017-2021",
+    "brand": "Mitsubishi",
+    "model": "Xpander",
+    "generation": "NC1W Pra-Facelift Besar (4-AT)",
+    "yearStart": 2017,
+    "yearEnd": 2021,
+    "body": "mpv",
+    "seats": {
+      "value": 7,
+      "status": "verified",
+      "sourceIds": [
+        "mmksi"
+      ]
+    },
+    "summary": "Low MPV dengan kabin paling lega, kedap suara terbaik di kelasnya, dan redaman suspensi yang terasa matang untuk perjalanan jauh. Generasi 2017–2021 awal masih memakai transmisi otomatis 4-percepatan konvensional. Perhatikan riwayat recall pompa bensin (fuel pump) dan kebocoran shockbreaker belakang pada unit tahun awal.",
+    "variants": [
+      {
+        "id": "1-5-gls-mt",
+        "name": "1.5 GLS / Exceed M/T",
+        "transmission": "manual",
+        "transmissionLabel": "5-speed manual",
+        "engineCc": {
+          "value": 1499,
+          "status": "verified",
+          "sourceIds": [
+            "mmksi"
+          ],
+          "note": "Mesin 4A91 1.5L DOHC MIVEC."
+        },
+        "fuel": "bensin",
+        "powerPs": {
+          "value": 105,
+          "status": "verified",
+          "sourceIds": [
+            "mmksi"
+          ]
+        },
+        "fuelEconomy": {
+          "value": {
+            "min": 11,
+            "max": 14
+          },
+          "status": "estimated",
+          "sourceIds": [
+            "bengkel-komunitas"
+          ]
+        },
+        "marketPrice": {
+          "value": {
+            "min": 152000000,
+            "max": 195000000
+          },
+          "status": "estimated",
+          "sourceIds": [
+            "pasar-id"
+          ]
+        }
+      },
+      {
+        "id": "1-5-ultimate-at",
+        "name": "1.5 Sport / Ultimate A/T",
+        "transmission": "automatic",
+        "transmissionLabel": "4-speed otomatis",
+        "engineCc": {
+          "value": 1499,
+          "status": "verified",
+          "sourceIds": [
+            "mmksi"
+          ]
+        },
+        "fuel": "bensin",
+        "powerPs": {
+          "value": 105,
+          "status": "verified",
+          "sourceIds": [
+            "mmksi"
+          ]
+        },
+        "fuelEconomy": {
+          "value": {
+            "min": 10,
+            "max": 13
+          },
+          "status": "estimated",
+          "sourceIds": [
+            "bengkel-komunitas"
+          ]
+        },
+        "marketPrice": {
+          "value": {
+            "min": 168000000,
+            "max": 228000000
+          },
+          "status": "estimated",
+          "sourceIds": [
+            "pasar-id"
+          ]
+        }
+      }
+    ],
+    "pros": [
+      {
+        "title": "Kedap kabin dan kualitas suspensi unggul di kelas Low MPV",
+        "detail": "Stabil di kecepatan tol dan tidak mudah membuat penumpang belakang mabuk darat."
+      },
+      {
+        "title": "Ruang kabin lebar dengan banyak laci penyimpanan",
+        "detail": "Tiga orang di baris kedua duduk lebih leluasa, serta kursi bisa dilipat rata lantai."
+      },
+      {
+        "title": "Ground clearance tinggi (205 mm)",
+        "detail": "Aman melewati genangan wajar maupun jalan bergelombang."
+      }
+    ],
+    "cons": [
+      {
+        "title": "Tarikan awal terasa agak berat",
+        "detail": "Bobot bodi yang kokoh membuat akselerasi bawah tidak segesit pesaing yang lebih ringan."
+      },
+      {
+        "title": "Harga suku cadang orisinal sedikit di atas Avanza/Ertiga",
+        "detail": "Masih wajar, namun beberapa komponen kaki-kaki dan bodi lebih mahal."
+      },
+      {
+        "title": "Lampu utama tipe bohlam halogen (2017–2019) kurang terang saat hujan malam",
+        "detail": "Baru diganti LED pada facelift 2020; periksa apakah pemilik lama memodifikasi kabel lampu secara aman."
+      }
+    ],
+    "problems": [
+      {
+        "id": "xpander-fuel-pump",
+        "component": "Pompa bensin (program recall resmi 2017–2019)",
+        "impact": "serius",
+        "symptoms": "Mesin tiba-tiba mati mendadak atau sulit dihidupkan.",
+        "cause": "Impeller di dalam pompa bensin memuai; Mitsubishi telah mengadakan program penggantian gratis resmi.",
+        "howToCheck": "Cek nomor rangka di bengkel resmi Mitsubishi atau buku servis untuk memastikan unit sudah menjalani penggantian fuel pump.",
+        "repairCost": {
+          "value": {
+            "min": 0,
+            "max": 2500000
+          },
+          "status": "estimated",
+          "sourceIds": [
+            "bengkel-komunitas"
+          ],
+          "note": "Gratis bila termasuk program kampanye perbaikan resmi di diler Mitsubishi."
+        },
+        "sourceIds": [
+          "mmksi",
+          "bengkel-komunitas"
+        ],
+        "checklistItemId": "xpander-f-pump"
+      },
+      {
+        "id": "xpander-rear-shock",
+        "component": "Shock absorber belakang rembes (unit 2017–2018)",
+        "impact": "biaya",
+        "symptoms": "Bagian belakang terasa amblas/memantul tidak wajar dan tampak basah oli di tabung shockbreaker.",
+        "cause": "Kelemahan komponen awal produksi yang umumnya sudah diperbarui pada produksi berikutnya.",
+        "howToCheck": "Intip tabung shockbreaker di balik roda belakang menggunakan senter; pastikan kering dan tidak berkerak oli.",
+        "repairCost": {
+          "value": {
+            "min": 1100000,
+            "max": 2200000
+          },
+          "status": "estimated",
+          "sourceIds": [
+            "bengkel-komunitas"
+          ]
+        },
+        "sourceIds": [
+          "bengkel-komunitas"
+        ],
+        "checklistItemId": "xpander-f-shock"
+      },
+      {
+        "id": "xpander-idle-up",
+        "component": "Putaran mesin (RPM) naik-turun saat awal dingin",
+        "impact": "ringan",
+        "symptoms": "RPM sempat mengayun ketika AC menyala pada unit tahun awal.",
+        "cause": "Kalibrasi ECU lama atau throttle body kotor.",
+        "howToCheck": "Hidupkan mesin saat dingin lalu nyalakan AC; amati jarum RPM.",
+        "repairCost": {
+          "value": {
+            "min": 300000,
+            "max": 800000
+          },
+          "status": "estimated",
+          "sourceIds": [
+            "bengkel-komunitas"
+          ],
+          "note": "Pembersihan throttle body & pembaruan software ECU di bengkel resmi."
+        },
+        "sourceIds": [
+          "bengkel-komunitas"
+        ]
+      }
+    ],
+    "ownership": {
+      "annualTax": {
+        "value": {
+          "min": 2700000,
+          "max": 3800000
+        },
+        "status": "estimated",
+        "sourceIds": [
+          "bapenda-jatim"
+        ]
+      },
+      "serviceCostPerYear": {
+        "value": {
+          "min": 2200000,
+          "max": 3800000
+        },
+        "status": "estimated",
+        "sourceIds": [
+          "bengkel-komunitas"
+        ]
+      },
+      "parts": [
+        {
+          "label": "Kampas rem depan",
+          "cost": {
+            "value": {
+              "min": 500000,
+              "max": 900000
+            },
+            "status": "estimated",
+            "sourceIds": [
+              "bengkel-komunitas"
+            ]
+          },
+          "per": "kejadian"
+        },
+        {
+          "label": "Shock absorber belakang (sepasang)",
+          "cost": {
+            "value": {
+              "min": 1100000,
+              "max": 2000000
+            },
+            "status": "estimated",
+            "sourceIds": [
+              "bengkel-komunitas"
+            ]
+          },
+          "per": "kejadian"
+        },
+        {
+          "label": "4 buah ban R16",
+          "cost": {
+            "value": {
+              "min": 3200000,
+              "max": 4600000
+            },
+            "status": "estimated",
+            "sourceIds": [
+              "bengkel-komunitas"
+            ]
+          },
+          "per": "kejadian"
+        }
+      ]
+    },
+    "verdict": {
+      "suitableFor": [
+        "Keluarga yang mengutamakan kenyamanan penumpang, kabin senyap, dan kestabilan perjalanan luar kota",
+        "Pembeli yang menginginkan MPV rasa crossover dengan ground clearance tinggi"
+      ],
+      "notSuitableFor": [
+        "Pembeli dengan dana ketat di bawah Rp150 juta",
+        "Pengemudi yang menyukai akselerasi bawah spontan"
+      ],
+      "strengths": [
+        "Kabin paling nyaman & kedap di kelasnya",
+        "Ground clearance 205 mm",
+        "Transmisi 4-AT mudah dirawat"
+      ],
+      "mainRisks": [
+        "Unit 2017–2019 yang belum ikut recall fuel pump",
+        "Shockbreaker belakang rembes"
+      ],
+      "mustCheck": [
+        "Status penggantian recall fuel pump di riwayat diler resmi",
+        "Rembesan oli pada tabung shockbreaker belakang",
+        "Keorisinalan instalasi kabel lampu depan"
+      ]
+    },
+    "goodFor": [
+      "kabin-luas",
+      "perjalanan-jauh"
+    ],
+    "checklistFocus": [
+      {
+        "id": "xpander-f-pump",
+        "category": "dokumen",
+        "title": "Bukti penyelesaian recall fuel pump resmi (unit 2017–2019)",
+        "how": [
+          "Periksa catatan di buku servis resmi atau stiker penanda kampanye perbaikan.",
+          "Jika belum, hubungi diler Mitsubishi dengan nomor rangka untuk klaim pemeriksaan."
+        ],
+        "ifProblem": "Pompa bensin lama berisiko membuat mesin mogok mendadak di perjalanan.",
+        "modelSpecific": true
+      },
+      {
+        "id": "xpander-f-shock",
+        "category": "kaki-kaki",
+        "title": "Rembesan oli pada shock absorber belakang",
+        "how": [
+          "Sorot bagian balik roda belakang kiri dan kanan dengan senter HP.",
+          "Perhatikan apakah batang/tabung peredam kejut basah oleh rembesan oli hitam."
+        ],
+        "ifProblem": "Perlu penggantian sepasang shockbreaker belakang agar mobil tidak limbung.",
+        "modelSpecific": true
+      }
+    ],
+    "sources": [
+      {
+        "id": "mmksi",
+        "title": "Spesifikasi Produk PT Mitsubishi Motors Krama Yudha Sales Indonesia",
+        "publisher": "Mitsubishi Motors Indonesia",
+        "url": "https://www.mitsubishi-motors.co.id",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "pasar-id",
+        "title": "Kompilasi Kisaran Iklan Mobil Bekas Indonesia (OLX, Mobil123, GridOto)",
+        "publisher": "Riset Pasar Kawan Mobil",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "bengkel-komunitas",
+        "title": "Rujukan Estimasi Servis Bengkel Umum, Spesialis & Komunitas Pemilik Indonesia",
+        "publisher": "Kompilasi Bengkel & Forum Pemilik",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "bapenda-jatim",
+        "title": "Perkiraan PKB Kendaraan Pertama Pribadi (Non-Progresif) Provinsi Jawa Timur",
+        "publisher": "Rujukan Info NJKB/PKB Bapenda Jatim",
+        "accessed": "2026-12-12"
+      }
+    ]
+  },
+  {
+    "slug": "toyota-rush-2018",
+    "brand": "Toyota",
+    "model": "Rush",
+    "generation": "All New F800 (7-Seater RWD)",
+    "yearStart": 2018,
+    "yearEnd": null,
+    "body": "suv",
+    "seats": {
+      "value": 7,
+      "status": "verified",
+      "sourceIds": [
+        "toyota-astra"
+      ]
+    },
+    "summary": "Low SUV 7 kursi berpenggerak roda belakang (RWD) dengan ground clearance tinggi (220 mm) dan fitur keselamatan lengkap (6 Airbag, VSC, ABS di semua tipe). Sangat tangguh untuk jalan bergelombang dan daerah rawan genangan, tetapi bantingannya kaku dan akselerasinya santai.",
+    "variants": [
+      {
+        "id": "1-5-g-mt",
+        "name": "1.5 G M/T",
+        "transmission": "manual",
+        "transmissionLabel": "5-speed manual",
+        "engineCc": {
+          "value": 1496,
+          "status": "verified",
+          "sourceIds": [
+            "toyota-astra"
+          ],
+          "note": "Mesin 2NR-VE 1.5L DOHC Dual VVT-i."
+        },
+        "fuel": "bensin",
+        "powerPs": {
+          "value": 104,
+          "status": "verified",
+          "sourceIds": [
+            "toyota-astra"
+          ]
+        },
+        "fuelEconomy": {
+          "value": {
+            "min": 11,
+            "max": 14
+          },
+          "status": "estimated",
+          "sourceIds": [
+            "bengkel-komunitas"
+          ]
+        },
+        "marketPrice": {
+          "value": {
+            "min": 165000000,
+            "max": 205000000
+          },
+          "status": "estimated",
+          "sourceIds": [
+            "pasar-id"
+          ]
+        }
+      },
+      {
+        "id": "1-5-trd-gr-at",
+        "name": "1.5 S TRD / GR Sport A/T",
+        "transmission": "automatic",
+        "transmissionLabel": "4-speed otomatis",
+        "engineCc": {
+          "value": 1496,
+          "status": "verified",
+          "sourceIds": [
+            "toyota-astra"
+          ]
+        },
+        "fuel": "bensin",
+        "powerPs": {
+          "value": 104,
+          "status": "verified",
+          "sourceIds": [
+            "toyota-astra"
+          ]
+        },
+        "fuelEconomy": {
+          "value": {
+            "min": 9,
+            "max": 12
+          },
+          "status": "estimated",
+          "sourceIds": [
+            "bengkel-komunitas"
+          ]
+        },
+        "marketPrice": {
+          "value": {
+            "min": 178000000,
+            "max": 232000000
+          },
+          "status": "estimated",
+          "sourceIds": [
+            "pasar-id"
+          ],
+          "note": "Unit GR Sport 2021–2023 berada di kisaran atas."
+        }
+      }
+    ],
+    "pros": [
+      {
+        "title": "Ground clearance 220 mm & penggerak RWD siap jalan rusak",
+        "detail": "Salah satu pilihan paling tenang untuk jalan daerah yang berlubang, berbatu, atau bertanjakan."
+      },
+      {
+        "title": "Fitur keselamatan standar sangat lengkap sejak tipe G",
+        "detail": "Semua varian sudah dilengkapi 6 SRS Airbags, Vehicle Stability Control (VSC), Hill-Start Assist, dan ABS."
+      },
+      {
+        "title": "Mesin 2NR-VE mudah dirawat karena sebasis dengan Avanza 1.5",
+        "detail": "Ketersediaan suku cadang mesin dan transmisi sangat terjamin."
+      }
+    ],
+    "cons": [
+      {
+        "title": "Suspensi terasa kaku dan agak limbung di kecepatan tinggi",
+        "detail": "Kombinasi bodi jangkung dan sasis semi-ladder membuat guncangan cukup terasa."
+      },
+      {
+        "title": "Performa mesin 104 PS terasa pas-pasan untuk bobot SUV",
+        "detail": "Putaran mesin meraung cukup tinggi saat mendahului di jalan tol atau tanjakan panjang."
+      },
+      {
+        "title": "Konsumsi BBM otomatis di dalam kota kurang irit",
+        "detail": "Rasio gigi akhir yang rapat membuat RPM cenderung tinggi."
+      }
+    ],
+    "problems": [
+      {
+        "id": "rush-gardan-jedug",
+        "component": "Bunyi jedug kopel / dengung gardan belakang",
+        "impact": "biaya",
+        "symptoms": "Terdengar hentakan halus dari kolong saat perpindahan transmisi atau dengung di kecepatan menengah.",
+        "cause": "Karakter celah gerak (backlash) kopel RWD atau telat mengganti oli gardan.",
+        "howToCheck": "Pindahkan tuas R ke D secara bergantian saat berhenti dan dengarkan dengung di kecepatan 60–80 km/jam.",
+        "repairCost": {
+          "value": {
+            "min": 600000,
+            "max": 2800000
+          },
+          "status": "estimated",
+          "sourceIds": [
+            "bengkel-komunitas"
+          ]
+        },
+        "sourceIds": [
+          "bengkel-komunitas"
+        ],
+        "checklistItemId": "rush-f-kolong"
+      },
+      {
+        "id": "rush-rack-steer",
+        "component": "Bushing rack steer & link stabilizer",
+        "impact": "biaya",
+        "symptoms": "Bunyi gluduk di roda depan akibat sering dipacu kencang di jalan berlubang.",
+        "cause": "Pemilik sebelumnya sering memanfaatkan ground clearance tinggi tanpa mengurangi kecepatan di jalan rusak.",
+        "howToCheck": "Periksa kolong sasis dari bekas benturan batu/lumpur tebal dan dengarkan bunyi suspensi depan.",
+        "repairCost": {
+          "value": {
+            "min": 1200000,
+            "max": 3600000
+          },
+          "status": "estimated",
+          "sourceIds": [
+            "bengkel-komunitas"
+          ]
+        },
+        "sourceIds": [
+          "bengkel-komunitas"
+        ]
+      }
+    ],
+    "ownership": {
+      "annualTax": {
+        "value": {
+          "min": 3000000,
+          "max": 4100000
+        },
+        "status": "estimated",
+        "sourceIds": [
+          "bapenda-jatim"
+        ]
+      },
+      "serviceCostPerYear": {
+        "value": {
+          "min": 2000000,
+          "max": 3500000
+        },
+        "status": "estimated",
+        "sourceIds": [
+          "bengkel-komunitas"
+        ]
+      },
+      "parts": [
+        {
+          "label": "Kampas rem depan",
+          "cost": {
+            "value": {
+              "min": 450000,
+              "max": 800000
+            },
+            "status": "estimated",
+            "sourceIds": [
+              "bengkel-komunitas"
+            ]
+          },
+          "per": "kejadian"
+        },
+        {
+          "label": "4 buah ban SUV R16 / R17",
+          "cost": {
+            "value": {
+              "min": 3600000,
+              "max": 5400000
+            },
+            "status": "estimated",
+            "sourceIds": [
+              "bengkel-komunitas"
+            ]
+          },
+          "per": "kejadian"
+        },
+        {
+          "label": "Shock absorber belakang (orisinal)",
+          "cost": {
+            "value": null,
+            "status": "unavailable",
+            "note": "Harga bervariasi antar kode part tahun produksi; konfirmasi ke bengkel resmi."
+          },
+          "per": "kejadian"
+        }
+      ]
+    },
+    "verdict": {
+      "suitableFor": [
+        "Keluarga yang tinggal atau sering bepergian ke area dengan aspal kurang mulus, perbukitan, atau rawan banjir ringan",
+        "Pembeli yang mengutamakan fitur keselamatan lengkap (6 Airbag + VSC) dengan perawatan mudah khas Toyota"
+      ],
+      "notSuitableFor": [
+        "Pengemudi yang mengutamakan keheningan kabin, bantingan empuk, dan efisiensi BBM kemacetan kota"
+      ],
+      "strengths": [
+        "Ground clearance 220 mm + RWD",
+        "6 Airbag & VSC standar",
+        "Mesin 2NR-VE mudah diservis"
+      ],
+      "mainRisks": [
+        "Kaki-kaki aus karena pemakaian kasar di medan berat",
+        "Dengung gardan belakang"
+      ],
+      "mustCheck": [
+        "Kondisi kolong sasis dari karat atau bekas hantaman medan berat",
+        "Suara gardan pada kecepatan 60–80 km/jam",
+        "Indikator VSC & Airbag di panel instrumen menyala lalu padam normal"
+      ]
+    },
+    "goodFor": [
+      "kabin-luas",
+      "perjalanan-jauh"
+    ],
+    "checklistFocus": [
+      {
+        "id": "rush-f-kolong",
+        "category": "kaki-kaki",
+        "title": "Kolong sasis, kopel RWD & suara dengung gardan",
+        "how": [
+          "Intip kolong mobil untuk memastikan tidak ada penyok di gardan atau karat tebal bekas lumpur/air asin.",
+          "Uji jalan 60–80 km/jam untuk mendengarkan dengung gardan belakang."
+        ],
+        "ifProblem": "SUV yang sering dipakai medan berat membutuhkan peremajaan bushing kaki-kaki dan penggantian oli gardan.",
+        "modelSpecific": true
+      }
+    ],
+    "sources": [
+      {
+        "id": "toyota-astra",
+        "title": "Arsip Brosur & Spesifikasi Resmi PT Toyota-Astra Motor",
+        "publisher": "Toyota-Astra Motor / Auto2000",
+        "url": "https://www.toyota.astra.co.id",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "pasar-id",
+        "title": "Kompilasi Kisaran Iklan Mobil Bekas Indonesia (OLX, Mobil123, GridOto)",
+        "publisher": "Riset Pasar Kawan Mobil",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "bengkel-komunitas",
+        "title": "Rujukan Estimasi Servis Bengkel Umum, Spesialis & Komunitas Pemilik Indonesia",
+        "publisher": "Kompilasi Bengkel & Forum Pemilik",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "bapenda-jatim",
+        "title": "Perkiraan PKB Kendaraan Pertama Pribadi (Non-Progresif) Provinsi Jawa Timur",
+        "publisher": "Rujukan Info NJKB/PKB Bapenda Jatim",
+        "accessed": "2026-12-12"
+      }
+    ]
+  },
+  {
+    "slug": "toyota-innova-reborn-2016-2020",
+    "brand": "Toyota",
+    "model": "Kijang Innova Reborn",
+    "generation": "AN140 (Pra-Facelift Kedua)",
+    "yearStart": 2016,
+    "yearEnd": 2020,
+    "body": "mpv",
+    "seats": {
+      "value": 7,
+      "status": "verified",
+      "sourceIds": [
+        "toyota-astra"
+      ],
+      "note": "Konfigurasi standar 7–8 penumpang (7 kursi pada tipe Captain Seat)."
+    },
+    "summary": "MPV medium bersasis tangga (ladder frame) yang menjadi tolok ukur daya tahan perjalanan jauh dan jalan rusak di Indonesia. Varian 2.4 Diesel (2GD-FTV) sangat bertenaga dan jauh lebih irit dibanding 2.0 Bensin, namun harga bekasnya tinggi dan menuntut kualitas solar yang baik.",
+    "variants": [
+      {
+        "id": "2-0-g-at-bensin",
+        "name": "2.0 G A/T Bensin",
+        "transmission": "automatic",
+        "transmissionLabel": "6-speed otomatis Super ECT",
+        "engineCc": {
+          "value": 1998,
+          "status": "verified",
+          "sourceIds": [
+            "toyota-astra"
+          ],
+          "note": "Mesin 1TR-FE 2.0L DOHC Dual VVT-i."
+        },
+        "fuel": "bensin",
+        "powerPs": {
+          "value": 139,
+          "status": "verified",
+          "sourceIds": [
+            "toyota-astra"
+          ]
+        },
+        "fuelEconomy": {
+          "value": {
+            "min": 7,
+            "max": 10
+          },
+          "status": "estimated",
+          "sourceIds": [
+            "bengkel-komunitas"
+          ],
+          "note": "Cukup boros di kemacetan kota karena bobot sasis tangga."
+        },
+        "marketPrice": {
+          "value": {
+            "min": 205000000,
+            "max": 275000000
+          },
+          "status": "estimated",
+          "sourceIds": [
+            "pasar-id"
+          ]
+        }
+      },
+      {
+        "id": "2-4-g-mt-diesel",
+        "name": "2.4 G M/T Diesel",
+        "transmission": "manual",
+        "transmissionLabel": "5-speed manual",
+        "engineCc": {
+          "value": 2393,
+          "status": "verified",
+          "sourceIds": [
+            "toyota-astra"
+          ],
+          "note": "Mesin 2GD-FTV 2.4L VNT Intercooler."
+        },
+        "fuel": "diesel",
+        "powerPs": {
+          "value": 149,
+          "status": "verified",
+          "sourceIds": [
+            "toyota-astra"
+          ]
+        },
+        "fuelEconomy": {
+          "value": {
+            "min": 12,
+            "max": 15
+          },
+          "status": "estimated",
+          "sourceIds": [
+            "bengkel-komunitas"
+          ]
+        },
+        "marketPrice": {
+          "value": {
+            "min": 250000000,
+            "max": 325000000
+          },
+          "status": "estimated",
+          "sourceIds": [
+            "pasar-id"
+          ]
+        }
+      },
+      {
+        "id": "2-4-v-at-diesel",
+        "name": "2.4 V A/T Diesel",
+        "transmission": "automatic",
+        "transmissionLabel": "6-speed otomatis Super ECT",
+        "engineCc": {
+          "value": 2393,
+          "status": "verified",
+          "sourceIds": [
+            "toyota-astra"
+          ]
+        },
+        "fuel": "diesel",
+        "powerPs": {
+          "value": 149,
+          "status": "verified",
+          "sourceIds": [
+            "toyota-astra"
+          ]
+        },
+        "fuelEconomy": {
+          "value": {
+            "min": 11,
+            "max": 14
+          },
+          "status": "estimated",
+          "sourceIds": [
+            "bengkel-komunitas"
+          ]
+        },
+        "marketPrice": {
+          "value": {
+            "min": 280000000,
+            "max": 365000000
+          },
+          "status": "estimated",
+          "sourceIds": [
+            "pasar-id"
+          ],
+          "note": "Varian diesel matic sangat diburu sehingga harganya bertahan tinggi."
+        }
+      }
+    ],
+    "pros": [
+      {
+        "title": "Sasis ladder frame dan kaki-kaki sangat badak",
+        "detail": "Tahan disiksa melewati jalan antar-provinsi yang bergelombang dengan muatan penuh."
+      },
+      {
+        "title": "Kabin lapang hingga baris ketiga untuk orang dewasa",
+        "detail": "Perjalanan lintas pulau tetap nyaman untuk 7 penumpang dewasa."
+      },
+      {
+        "title": "Mesin diesel 2GD-FTV bertorsi besar dan tahan lama",
+        "detail": "Torsi melimpah sejak putaran rendah membuat tanjakan panjang terasa ringan."
+      }
+    ],
+    "cons": [
+      {
+        "title": "Varian 2.0 Bensin boros untuk pemakaian dalam kota",
+        "detail": "Konsumsi 7–8 km/l di kemacetan membuat biaya BBM bulanan membengkak."
+      },
+      {
+        "title": "Harga bekas varian Diesel sangat tinggi",
+        "detail": "Selisih harga bekas diesel dan bensin bisa mencapai Rp40–60 juta di tahun yang sama."
+      },
+      {
+        "title": "Dimensi bongsor untuk gang atau garasi kecil",
+        "detail": "Panjang 4,73 meter membutuhkan ruang parkir yang memadai."
+      }
+    ],
+    "problems": [
+      {
+        "id": "innova-injektor-solar",
+        "component": "Injektor & sistem bahan bakar diesel (akibat solar kotor)",
+        "impact": "serius",
+        "symptoms": "Mesin pincang, asap hitam pekat berlebih, tenaga drop, atau indikator filter solar menyala.",
+        "cause": "Pemilik lama rutin mengisi solar bersulfur tinggi dan jarang mengganti filter solar.",
+        "howToCheck": "Periksa riwayat penggantian filter solar, lihat warna asap saat akselerasi, dan wajib lakukan pemindaian (scanner) nilai koreksi injektor di bengkel.",
+        "repairCost": {
+          "value": {
+            "min": 4000000,
+            "max": 16000000
+          },
+          "status": "estimated",
+          "sourceIds": [
+            "bengkel-komunitas"
+          ],
+          "note": "Kalibrasi/servis lebih ringan; ganti 4 nosel injektor baru sangat mahal."
+        },
+        "sourceIds": [
+          "bengkel-komunitas"
+        ],
+        "checklistItemId": "innova-f-diesel"
+      },
+      {
+        "id": "innova-bushing-lower",
+        "component": "Bushing lower arm & ball joint depan",
+        "impact": "biaya",
+        "symptoms": "Ban depan aus tidak rata (makan dalam) dan setir terasa lari di kecepatan tinggi.",
+        "cause": "Bobot mesin berat ditambah pemakaian jarak tempuh ratusan ribu kilometer.",
+        "howToCheck": "Periksa pola keausan telapak ban depan dari sisi dalam dan luar.",
+        "repairCost": {
+          "value": {
+            "min": 1500000,
+            "max": 3800000
+          },
+          "status": "estimated",
+          "sourceIds": [
+            "bengkel-komunitas"
+          ]
+        },
+        "sourceIds": [
+          "bengkel-komunitas"
+        ]
+      }
+    ],
+    "ownership": {
+      "annualTax": {
+        "value": {
+          "min": 3800000,
+          "max": 5800000
+        },
+        "status": "estimated",
+        "sourceIds": [
+          "bapenda-jatim"
+        ],
+        "note": "PKB Jawa Timur lebih tinggi dari kelas Low MPV."
+      },
+      "serviceCostPerYear": {
+        "value": {
+          "min": 2800000,
+          "max": 5000000
+        },
+        "status": "estimated",
+        "sourceIds": [
+          "bengkel-komunitas"
+        ],
+        "note": "Varian diesel membutuhkan penggantian rutin filter solar."
+      },
+      "parts": [
+        {
+          "label": "Filter solar (varian Diesel)",
+          "cost": {
+            "value": {
+              "min": 180000,
+              "max": 380000
+            },
+            "status": "estimated",
+            "sourceIds": [
+              "bengkel-komunitas"
+            ]
+          },
+          "per": "kejadian",
+          "hint": "Ganti rutin setiap 10.000–20.000 km."
+        },
+        {
+          "label": "Kampas rem depan",
+          "cost": {
+            "value": {
+              "min": 650000,
+              "max": 1200000
+            },
+            "status": "estimated",
+            "sourceIds": [
+              "bengkel-komunitas"
+            ]
+          },
+          "per": "kejadian"
+        },
+        {
+          "label": "4 buah ban R16",
+          "cost": {
+            "value": {
+              "min": 3800000,
+              "max": 5600000
+            },
+            "status": "estimated",
+            "sourceIds": [
+              "bengkel-komunitas"
+            ]
+          },
+          "per": "kejadian"
+        }
+      ]
+    },
+    "verdict": {
+      "suitableFor": [
+        "Keluarga besar yang rutin menempuh perjalanan jauh antar-kota dengan anggaran di atas Rp210 juta",
+        "Varian Bensin: cocok jika jarak tempuh tahunan rendah (harga beli jauh lebih murah); Varian Diesel: cocok jika jarak tempuh tinggi"
+      ],
+      "notSuitableFor": [
+        "Pengemudi pemula dengan garasi rumah sempit atau akses jalan gang kecil",
+        "Komuter harian jarak jauh yang mengambil varian 2.0 Bensin tanpa menghitung anggaran BBM"
+      ],
+      "strengths": [
+        "Daya tahan sasis & kaki-kaki luar biasa",
+        "Kabin 7 dewasa nyaman",
+        "Nilai jual kembali sangat kuat"
+      ],
+      "mainRisks": [
+        "Injektor diesel bermasalah akibat riwayat solar berkualitas rendah",
+        "Unit eks operasional perusahaan dengan jarak tempuh ratusan ribu km yang diputar mundur"
+      ],
+      "mustCheck": [
+        "Nilai koreksi injektor diesel menggunakan scanner bengkel",
+        "Riwayat servis resmi untuk memvalidasi kilometer asli",
+        "Keausan merata pada ban depan"
+      ]
+    },
+    "goodFor": [
+      "kabin-luas",
+      "perjalanan-jauh"
+    ],
+    "checklistFocus": [
+      {
+        "id": "innova-f-diesel",
+        "category": "mesin",
+        "title": "Kesehatan injektor & asap knalpot (khusus varian 2.4 Diesel)",
+        "how": [
+          "Tanyakan jenis solar yang biasa dipakai pemilik dan kapan terakhir filter solar diganti.",
+          "Minta bengkel mengecek nilai feedback/koreksi injektor lewat OBD scanner sebelum transaksi."
+        ],
+        "ifProblem": "Perbaikan 4 injektor common-rail diesel memakan biaya belasan juta rupiah.",
+        "modelSpecific": true
+      }
+    ],
+    "sources": [
+      {
+        "id": "toyota-astra",
+        "title": "Arsip Brosur & Spesifikasi Resmi PT Toyota-Astra Motor",
+        "publisher": "Toyota-Astra Motor / Auto2000",
+        "url": "https://www.toyota.astra.co.id",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "pasar-id",
+        "title": "Kompilasi Kisaran Iklan Mobil Bekas Indonesia (OLX, Mobil123, GridOto)",
+        "publisher": "Riset Pasar Kawan Mobil",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "bengkel-komunitas",
+        "title": "Rujukan Estimasi Servis Bengkel Umum, Spesialis & Komunitas Pemilik Indonesia",
+        "publisher": "Kompilasi Bengkel & Forum Pemilik",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "bapenda-jatim",
+        "title": "Perkiraan PKB Kendaraan Pertama Pribadi (Non-Progresif) Provinsi Jawa Timur",
+        "publisher": "Rujukan Info NJKB/PKB Bapenda Jatim",
+        "accessed": "2026-12-12"
+      }
+    ]
+  },
+  {
+    "slug": "toyota-calya-2016-2022",
+    "brand": "Toyota",
+    "model": "Calya",
+    "generation": "B401 (1.2 Dual VVT-i)",
+    "yearStart": 2016,
+    "yearEnd": 2022,
+    "body": "mpv",
+    "seats": {
+      "value": 7,
+      "status": "verified",
+      "sourceIds": [
+        "toyota-astra"
+      ]
+    },
+    "summary": "MPV LCGC 7 kursi paling rasional untuk anggaran di sekitar Rp100–135 juta. Mesin 1.2L 4-silinder cukup irit dan pajak tahunannya murah, tetapi ruang baris ketiga sempit dan banyak unit di pasaran merupakan bekas taksi daring.",
+    "variants": [
+      {
+        "id": "1-2-g-mt",
+        "name": "1.2 G M/T",
+        "transmission": "manual",
+        "transmissionLabel": "5-speed manual",
+        "engineCc": {
+          "value": 1197,
+          "status": "verified",
+          "sourceIds": [
+            "toyota-astra"
+          ],
+          "note": "Mesin 3NR-VE 4-silinder DOHC Dual VVT-i."
+        },
+        "fuel": "bensin",
+        "powerPs": {
+          "value": 88,
+          "status": "verified",
+          "sourceIds": [
+            "toyota-astra"
+          ]
+        },
+        "fuelEconomy": {
+          "value": {
+            "min": 14,
+            "max": 18
+          },
+          "status": "estimated",
+          "sourceIds": [
+            "bengkel-komunitas"
+          ]
+        },
+        "marketPrice": {
+          "value": {
+            "min": 95000000,
+            "max": 132000000
+          },
+          "status": "estimated",
+          "sourceIds": [
+            "pasar-id"
+          ]
+        }
+      },
+      {
+        "id": "1-2-g-at",
+        "name": "1.2 G A/T",
+        "transmission": "automatic",
+        "transmissionLabel": "4-speed otomatis",
+        "engineCc": {
+          "value": 1197,
+          "status": "verified",
+          "sourceIds": [
+            "toyota-astra"
+          ]
+        },
+        "fuel": "bensin",
+        "powerPs": {
+          "value": 88,
+          "status": "verified",
+          "sourceIds": [
+            "toyota-astra"
+          ]
+        },
+        "fuelEconomy": {
+          "value": {
+            "min": 12,
+            "max": 15
+          },
+          "status": "estimated",
+          "sourceIds": [
+            "bengkel-komunitas"
+          ]
+        },
+        "marketPrice": {
+          "value": {
+            "min": 105000000,
+            "max": 142000000
+          },
+          "status": "estimated",
+          "sourceIds": [
+            "pasar-id"
+          ]
+        }
+      }
+    ],
+    "pros": [
+      {
+        "title": "Biaya beli, pajak, dan BBM sangat ramah anggaran",
+        "detail": "Pilihan termurah untuk mendapatkan mobil tahun relatif muda dengan 3 baris tempat duduk."
+      },
+      {
+        "title": "Mesin 3NR-VE 4-silinder awet dan mudah diservis",
+        "detail": "Sama dengan mesin Agya 1.2; suku cadang tersedia luas hingga kota kecil."
+      },
+      {
+        "title": "Fitur keselamatan dasar cukup baik di tipe G",
+        "detail": "Sudah dilengkapi Dual SRS Airbag, ISOFIX, dan rem ABS."
+      }
+    ],
+    "cons": [
+      {
+        "title": "Suspensi belakang mudah amblas saat terisi penuh",
+        "detail": "Per belakang bawaan cukup lunak sehingga bodi turun ketika diisi 6–7 orang."
+      },
+      {
+        "title": "Plafon hanya memakai air circulator, bukan AC double blower dingin",
+        "detail": "Kipas di plafon hanya mengembuskan udara dingin dari kisi AC depan ke baris belakang."
+      },
+      {
+        "title": "Populasi unit bekas taksi online sangat besar",
+        "detail": "Banyak unit berjarak tempuh >150.000 km yang dipoles dan diputar odometernya."
+      }
+    ],
+    "problems": [
+      {
+        "id": "calya-rear-spring",
+        "component": "Per & stopper suspensi belakang amblas",
+        "impact": "ringan",
+        "symptoms": "Bagian belakang kandas atau mentok stopper (bunyi jedug) saat membawa penumpang penuh.",
+        "cause": "Karakter pegas belakang bawaan yang lembut atau kelelahan material eks beban berat.",
+        "howToCheck": "Amati ketinggian sela ban belakang dengan spatbor dalam posisi kosong dan saat diduduki 3 orang di belakang.",
+        "repairCost": {
+          "value": {
+            "min": 600000,
+            "max": 1500000
+          },
+          "status": "estimated",
+          "sourceIds": [
+            "bengkel-komunitas"
+          ]
+        },
+        "sourceIds": [
+          "bengkel-komunitas"
+        ],
+        "checklistItemId": "calya-f-taksi"
+      },
+      {
+        "id": "calya-power-window",
+        "component": "Sakelar power window & motor kipas radiator",
+        "impact": "ringan",
+        "symptoms": "Kaca jendela macet atau suhu mesin naik karena kipas radiator melemah pada jam terbang tinggi.",
+        "cause": "Jam operasional mesin yang panjang di kemacetan (khususnya unit eks taksi daring).",
+        "howToCheck": "Uji seluruh tombol kaca dan pastikan kipas radiator otomatis menyala-mati normal tanpa bunyi kasar.",
+        "repairCost": {
+          "value": {
+            "min": 400000,
+            "max": 1300000
+          },
+          "status": "estimated",
+          "sourceIds": [
+            "bengkel-komunitas"
+          ]
+        },
+        "sourceIds": [
+          "bengkel-komunitas"
+        ]
+      }
+    ],
+    "ownership": {
+      "annualTax": {
+        "value": {
+          "min": 1500000,
+          "max": 2200000
+        },
+        "status": "estimated",
+        "sourceIds": [
+          "bapenda-jatim"
+        ]
+      },
+      "serviceCostPerYear": {
+        "value": {
+          "min": 1500000,
+          "max": 2600000
+        },
+        "status": "estimated",
+        "sourceIds": [
+          "bengkel-komunitas"
+        ]
+      },
+      "parts": [
+        {
+          "label": "Kampas rem depan",
+          "cost": {
+            "value": {
+              "min": 280000,
+              "max": 500000
+            },
+            "status": "estimated",
+            "sourceIds": [
+              "bengkel-komunitas"
+            ]
+          },
+          "per": "kejadian"
+        },
+        {
+          "label": "Motor fan radiator",
+          "cost": {
+            "value": {
+              "min": 550000,
+              "max": 1100000
+            },
+            "status": "estimated",
+            "sourceIds": [
+              "bengkel-komunitas"
+            ]
+          },
+          "per": "kejadian"
+        },
+        {
+          "label": "4 buah ban R14",
+          "cost": {
+            "value": {
+              "min": 2000000,
+              "max": 2900000
+            },
+            "status": "estimated",
+            "sourceIds": [
+              "bengkel-komunitas"
+            ]
+          },
+          "per": "kejadian"
+        }
+      ]
+    },
+    "verdict": {
+      "suitableFor": [
+        "Keluarga muda dengan budget sekitar Rp100–135 juta yang sesekali butuh kursi baris ketiga untuk anak-anak",
+        "Pengguna harian yang memprioritaskan pajak murah dan keiritan BBM"
+      ],
+      "notSuitableFor": [
+        "Perjalanan jauh rutin dengan 7 orang dewasa penuh",
+        "Daerah bertanjakan terjal dengan beban penuh (penggerak FWD + mesin 1.2L terasa bekerja keras)"
+      ],
+      "strengths": [
+        "Biaya kepemilikan sangat rendah",
+        "Mesin 4-silinder irit",
+        "Tipe G sudah ABS & 2 Airbag"
+      ],
+      "mainRisks": [
+        "Tertipu unit bekas taksi online dengan kilometer putaran",
+        "Suspensi belakang lemah"
+      ],
+      "mustCheck": [
+        "Ciri bekas pemakaian taksi online (keausan jok belakang kanan-kiri, engsel pintu belakang, karet pedal, riwayat servis)",
+        "Putaran motor fan radiator",
+        "Ketinggian suspensi belakang"
+      ]
+    },
+    "goodFor": [
+      "irit",
+      "perawatan-murah",
+      "kota"
+    ],
+    "checklistFocus": [
+      {
+        "id": "calya-f-taksi",
+        "category": "interior",
+        "title": "Pemeriksaan tanda bekas taksi daring (keausan pintu & jok baris kedua)",
+        "how": [
+          "Periksa apakah busa jok baris kedua sebelah kiri sudah kempes dan engsel pintu belakang kiri aus/oblak karena dibuka-tutup ribuan kali.",
+          "Bandingkan angka odometer dengan buku servis dan kondisi kulit setir."
+        ],
+        "ifProblem": "Unit eks taksi daring menempuh jam kerja mesin sangat tinggi; jangan beli dengan harga unit pemakaian pribadi.",
+        "modelSpecific": true
+      }
+    ],
+    "sources": [
+      {
+        "id": "toyota-astra",
+        "title": "Arsip Brosur & Spesifikasi Resmi PT Toyota-Astra Motor",
+        "publisher": "Toyota-Astra Motor / Auto2000",
+        "url": "https://www.toyota.astra.co.id",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "pasar-id",
+        "title": "Kompilasi Kisaran Iklan Mobil Bekas Indonesia (OLX, Mobil123, GridOto)",
+        "publisher": "Riset Pasar Kawan Mobil",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "bengkel-komunitas",
+        "title": "Rujukan Estimasi Servis Bengkel Umum, Spesialis & Komunitas Pemilik Indonesia",
+        "publisher": "Kompilasi Bengkel & Forum Pemilik",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "bapenda-jatim",
+        "title": "Perkiraan PKB Kendaraan Pertama Pribadi (Non-Progresif) Provinsi Jawa Timur",
+        "publisher": "Rujukan Info NJKB/PKB Bapenda Jatim",
+        "accessed": "2026-12-12"
+      }
+    ]
+  },
+  {
+    "slug": "toyota-agya-1-2-2017-2022",
+    "brand": "Toyota",
+    "model": "Agya 1.2",
+    "generation": "B101 Facelift 1.2L 4-Silinder",
+    "yearStart": 2017,
+    "yearEnd": 2022,
+    "body": "hatchback",
+    "seats": {
+      "value": 5,
+      "status": "verified",
+      "sourceIds": [
+        "toyota-astra"
+      ]
+    },
+    "summary": "Versi penyempurnaan besar dari Agya generasi awal karena sudah mengganti mesin 1.0L 3-silinder menjadi 1.2L 4-silinder Dual VVT-i (mulai April 2017). Jauh lebih halus, irit, dan masih memakai transmisi matic 4-speed konvensional yang bandel serta murah dirawat.",
+    "variants": [
+      {
+        "id": "1-2-g-mt",
+        "name": "1.2 G M/T",
+        "transmission": "manual",
+        "transmissionLabel": "5-speed manual",
+        "engineCc": {
+          "value": 1197,
+          "status": "verified",
+          "sourceIds": [
+            "toyota-astra"
+          ],
+          "note": "Mesin 3NR-VE 4-silinder DOHC Dual VVT-i."
+        },
+        "fuel": "bensin",
+        "powerPs": {
+          "value": 88,
+          "status": "verified",
+          "sourceIds": [
+            "toyota-astra"
+          ]
+        },
+        "fuelEconomy": {
+          "value": {
+            "min": 15,
+            "max": 19
+          },
+          "status": "estimated",
+          "sourceIds": [
+            "bengkel-komunitas"
+          ]
+        },
+        "marketPrice": {
+          "value": {
+            "min": 95000000,
+            "max": 130000000
+          },
+          "status": "estimated",
+          "sourceIds": [
+            "pasar-id"
+          ]
+        }
+      },
+      {
+        "id": "1-2-trd-at",
+        "name": "1.2 G / TRD S A/T",
+        "transmission": "automatic",
+        "transmissionLabel": "4-speed otomatis",
+        "engineCc": {
+          "value": 1197,
+          "status": "verified",
+          "sourceIds": [
+            "toyota-astra"
+          ]
+        },
+        "fuel": "bensin",
+        "powerPs": {
+          "value": 88,
+          "status": "verified",
+          "sourceIds": [
+            "toyota-astra"
+          ]
+        },
+        "fuelEconomy": {
+          "value": {
+            "min": 13,
+            "max": 17
+          },
+          "status": "estimated",
+          "sourceIds": [
+            "bengkel-komunitas"
+          ]
+        },
+        "marketPrice": {
+          "value": {
+            "min": 105000000,
+            "max": 145000000
+          },
+          "status": "estimated",
+          "sourceIds": [
+            "pasar-id"
+          ],
+          "note": "Tipe TRD S / GR Sport 2021–2022 berada di batas atas."
+        }
+      }
+    ],
+    "pros": [
+      {
+        "title": "Transmisi otomatis 4-AT konvensional mudah dan murah dirawat",
+        "detail": "Tidak sesensitif CVT, cocok untuk pembeli awam yang khawatir risiko perbaikan matic mahal."
+      },
+      {
+        "title": "Mesin 1.2L 4-silinder jauh lebih minim getaran dibanding Agya 1.0L",
+        "detail": "Tenaga 88 PS ringan untuk bodi sekecil ini."
+      },
+      {
+        "title": "Pajak dan perawatan termasuk paling murah di Indonesia",
+        "detail": "Sangat aman untuk anggaran mahasiswa atau keluarga kecil."
+      }
+    ],
+    "cons": [
+      {
+        "title": "Posisi mengemudi kurang fleksibel",
+        "detail": "Pengaturan setir terbatas dan busa kursi agak tipis untuk perjalanan berjam-jam."
+      },
+      {
+        "title": "Bantingan agak kaku dan kabin bising di kecepatan tol",
+        "detail": "Karakter khas city car LCGC berbobot ringan."
+      },
+      {
+        "title": "Rem ABS hanya ada di varian tertinggi (TRD S / GR Sport)",
+        "detail": "Varian 1.2 G standar belum dilengkapi ABS; periksa spesifikasi tipe yang Anda incar."
+      }
+    ],
+    "problems": [
+      {
+        "id": "agya-support-shock",
+        "component": "Karet support shockbreaker depan",
+        "impact": "ringan",
+        "symptoms": "Bunyi gluduk di area atas roda depan saat melintas jalan rusak.",
+        "cause": "Karet tumpuan shock depan mengeras dan pecah seiring usia.",
+        "howToCheck": "Buka kap mesin, lihat celah karet mangkok shock di kiri-kanan atas ruang mesin, lalu uji di jalan tidak rata.",
+        "repairCost": {
+          "value": {
+            "min": 450000,
+            "max": 1000000
+          },
+          "status": "estimated",
+          "sourceIds": [
+            "bengkel-komunitas"
+          ]
+        },
+        "sourceIds": [
+          "bengkel-komunitas"
+        ],
+        "checklistItemId": "agya-f-shock"
+      },
+      {
+        "id": "agya-idle",
+        "component": "Throttle body kotor (getar saat AC hidup)",
+        "impact": "ringan",
+        "symptoms": "Putaran langsam turun dan bergetar ketika kompresor AC menyala.",
+        "cause": "Kerak karbon menumpuk pada katup udara.",
+        "howToCheck": "Amati kestabilan jarum RPM saat kompresor AC menyala dan mati.",
+        "repairCost": {
+          "value": {
+            "min": 250000,
+            "max": 600000
+          },
+          "status": "estimated",
+          "sourceIds": [
+            "bengkel-komunitas"
+          ]
+        },
+        "sourceIds": [
+          "bengkel-komunitas"
+        ]
+      }
+    ],
+    "ownership": {
+      "annualTax": {
+        "value": {
+          "min": 1500000,
+          "max": 2200000
+        },
+        "status": "estimated",
+        "sourceIds": [
+          "bapenda-jatim"
+        ]
+      },
+      "serviceCostPerYear": {
+        "value": {
+          "min": 1400000,
+          "max": 2400000
+        },
+        "status": "estimated",
+        "sourceIds": [
+          "bengkel-komunitas"
+        ]
+      },
+      "parts": [
+        {
+          "label": "Kampas rem depan",
+          "cost": {
+            "value": {
+              "min": 280000,
+              "max": 500000
+            },
+            "status": "estimated",
+            "sourceIds": [
+              "bengkel-komunitas"
+            ]
+          },
+          "per": "kejadian"
+        },
+        {
+          "label": "Karet support shock depan (sepasang)",
+          "cost": {
+            "value": {
+              "min": 350000,
+              "max": 750000
+            },
+            "status": "estimated",
+            "sourceIds": [
+              "bengkel-komunitas"
+            ]
+          },
+          "per": "kejadian"
+        },
+        {
+          "label": "4 buah ban R14",
+          "cost": {
+            "value": {
+              "min": 2000000,
+              "max": 2800000
+            },
+            "status": "estimated",
+            "sourceIds": [
+              "bengkel-komunitas"
+            ]
+          },
+          "per": "kejadian"
+        }
+      ]
+    },
+    "verdict": {
+      "suitableFor": [
+        "Pembeli mobil pertama yang menginginkan matic konvensional awet dengan budget sekitar Rp105–135 juta",
+        "Komuter dalam kota dengan akses jalan atau parkiran terbatas"
+      ],
+      "notSuitableFor": [
+        "Pengguna yang rutin melaju jarak jauh di jalan tol antarkota",
+        "Keluarga yang membutuhkan ruang bagasi besar untuk kereta bayi/koper"
+      ],
+      "strengths": [
+        "Matic 4-AT konvensional tangguh",
+        "Pajak & servis sangat murah",
+        "Irit BBM"
+      ],
+      "mainRisks": [
+        "Salah membeli varian 1.0L 3-silinder jika tidak memeriksa kode mesin (tahun transisi 2017)"
+      ],
+      "mustCheck": [
+        "Pastikan kode mesin di STNK 1.197 cc (4-silinder), bukan 998 cc",
+        "Kondisi karet support shock depan",
+        "Kelengkapan rem ABS sesuai varian (TRD S)"
+      ]
+    },
+    "goodFor": [
+      "irit",
+      "kota",
+      "perawatan-murah"
+    ],
+    "checklistFocus": [
+      {
+        "id": "agya-f-shock",
+        "category": "kaki-kaki",
+        "title": "Karet support shock depan & verifikasi mesin 1.2L 4-silinder",
+        "how": [
+          "Di STNK pastikan isi silinder tertulis 1.197 cc (jika Anda mengincar varian 1.2 yang halus).",
+          "Periksa bunyi tumpuan shock depan saat melintas polisi tidur."
+        ],
+        "ifProblem": "Penggantian karet support shock murah dan mudah ditangani bengkel umum.",
+        "modelSpecific": true
+      }
+    ],
+    "sources": [
+      {
+        "id": "toyota-astra",
+        "title": "Arsip Brosur & Spesifikasi Resmi PT Toyota-Astra Motor",
+        "publisher": "Toyota-Astra Motor / Auto2000",
+        "url": "https://www.toyota.astra.co.id",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "pasar-id",
+        "title": "Kompilasi Kisaran Iklan Mobil Bekas Indonesia (OLX, Mobil123, GridOto)",
+        "publisher": "Riset Pasar Kawan Mobil",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "bengkel-komunitas",
+        "title": "Rujukan Estimasi Servis Bengkel Umum, Spesialis & Komunitas Pemilik Indonesia",
+        "publisher": "Kompilasi Bengkel & Forum Pemilik",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "bapenda-jatim",
+        "title": "Perkiraan PKB Kendaraan Pertama Pribadi (Non-Progresif) Provinsi Jawa Timur",
+        "publisher": "Rujukan Info NJKB/PKB Bapenda Jatim",
+        "accessed": "2026-12-12"
+      }
+    ]
+  }
+]
