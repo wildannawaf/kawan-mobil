@@ -18,7 +18,7 @@ Route::get('/mobil/{slug}', [CarController::class, 'show'])->name('mobil.show');
 Route::get('/checklist', [ChecklistController::class, 'index'])->name('checklist.index');
 Route::get('/checklist/{slug}', [ChecklistController::class, 'show'])->name('checklist.show');
 
-// Route::get('/tanya', [TanyaController::class, 'index'])->name('tanya');
+Route::get('/tanya', [TanyaController::class, 'index'])->name('tanya');
 // Route::get('/api/tanya', [TanyaController::class, 'status'])->name('api.tanya.status');
 // Route::post('/api/tanya', [TanyaController::class, 'ask'])->name('api.tanya.ask');
 
