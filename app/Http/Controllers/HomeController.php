@@ -38,9 +38,9 @@ class HomeController extends Controller
                 ],
                 [
                     'title' => 'Mau cek unit hari ini',
-                    // 'body' => 'Buka checklist di HP saat melihat mobil. Tandai setiap poin, lalu lihat apa yang perlu ditanyakan ke penjual atau mekanik.',
-                    // 'href' => route('checklist.index'),
-                    // 'cta' => 'Buka checklist',
+                    'body' => 'Buka checklist di HP saat melihat mobil. Tandai setiap poin, lalu lihat apa yang perlu ditanyakan ke penjual atau mekanik.',
+                    'href' => route('checklist.index'),
+                    'cta' => 'Buka checklist',
                 ],
             ],
             'inside' => [
