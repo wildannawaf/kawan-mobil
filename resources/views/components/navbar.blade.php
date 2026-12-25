@@ -8,6 +8,8 @@
         ['href' => route('tanya'), 'prefix' => 'tanya', 'label' => 'Tanya Kawan', 'short' => 'Tanya', 'icon' => 'chat'],
     ];
     $savedActive = $isActive('tersimpan');
+    $user = auth()->user();
+    $dashActive = $isActive('dashboard') || $isActive('admin') || $isActive('kurator') || $isActive('inspektor');
 @endphp
 
 <header class="sticky top-0 z-40 border-b border-line bg-paper/95 backdrop-blur-[2px]">
@@ -45,14 +47,35 @@
             @endforeach
         </nav>
 
-        <a
-            href="{{ route('tersimpan') }}"
-            @if($savedActive) aria-current="page" @endif
-            class="font-ui inline-flex h-10 items-center gap-2 rounded-[var(--radius-control)] border px-3 text-[14px] font-semibold transition-colors {{ $savedActive ? 'border-navy bg-navy text-white' : 'border-transparent text-ink-2 hover:border-line hover:bg-white hover:text-navy' }}"
-        >
-            <svg aria-hidden="true" class="size-[18px]" data-saved-icon viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>
-            <span>Tersimpan</span>
-            <span data-saved-count class="num text-[13px] {{ $savedActive ? 'text-white' : 'text-navy' }}" hidden></span>
-        </a>
+        <div class="flex items-center gap-2">
+            <a
+                href="{{ route('tersimpan') }}"
+                @if($savedActive) aria-current="page" @endif
+                class="font-ui inline-flex h-10 items-center gap-2 rounded-[var(--radius-control)] border px-2.5 text-[14px] font-semibold transition-colors {{ $savedActive ? 'border-navy bg-navy text-white' : 'border-transparent text-ink-2 hover:border-line hover:bg-white hover:text-navy' }}"
+            >
+                <svg aria-hidden="true" class="size-[18px]" data-saved-icon viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>
+                <span class="hidden sm:inline">Tersimpan</span>
+                <span data-saved-count class="num text-[13px] {{ $savedActive ? 'text-white' : 'text-navy' }}" hidden></span>
+            </a>
+
+            @if($user)
+                <a
+                    href="{{ route('dashboard') }}"
+                    class="font-ui inline-flex h-10 items-center gap-2 rounded-[var(--radius-control)] border px-3 text-[13px] font-semibold transition-colors {{ $dashActive ? 'border-navy bg-navy text-white' : 'border-line bg-white text-navy hover:bg-muted-bg' }}"
+                >
+                    <span class="max-w-[90px] truncate">{{ $user->name }}</span>
+                    <span class="hidden rounded-[2px] px-1.5 py-0.5 text-[10px] uppercase tracking-wider sm:inline {{ $dashActive ? 'bg-white/20 text-white' : $user->role->badgeClass() }}">
+                        {{ $user->role->value }}
+                    </span>
+                </a>
+            @else
+                <a
+                    href="{{ route('login') }}"
+                    class="font-ui inline-flex h-10 items-center rounded-[var(--radius-control)] border border-navy bg-white px-3 text-[13px] font-semibold text-navy transition-colors hover:bg-navy hover:text-white"
+                >
+                    Masuk
+                </a>
+            @endif
+        </div>
     </div>
 </header>
