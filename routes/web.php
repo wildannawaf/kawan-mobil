@@ -54,6 +54,8 @@ Route::middleware('auth')->group(function () {
 // Role: Kurator Data (+ Admin)
 Route::middleware(['auth', 'role:admin,curator'])->prefix('kurator')->name('curator.')->group(function () {
     Route::get('/katalog', [CuratorController::class, 'catalog'])->name('catalog');
+    Route::get('/mobil/tambah', [CuratorController::class, 'createCar'])->name('cars.create');
+    Route::post('/mobil', [CuratorController::class, 'storeCar'])->name('cars.store');
     Route::post('/glosarium', [CuratorController::class, 'storeGlossary'])->name('glossary.store');
 });
 

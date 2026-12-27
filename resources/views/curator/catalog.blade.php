@@ -9,7 +9,10 @@
             <p class="label-caps text-teal-ink">Panel Kurator Data</p>
             <h1 class="mt-1 text-h1-sm md:text-h1">Integritas data katalog &amp; kamus istilah</h1>
         </div>
-        <a href="{{ route('dashboard') }}" class="font-ui text-[14px] font-semibold text-teal-ink underline underline-offset-4">← Kembali ke Workspace</a>
+        <div class="flex flex-wrap items-center gap-3">
+            <a href="{{ route('dashboard') }}" class="font-ui text-[14px] font-semibold text-teal-ink underline underline-offset-4">← Kembali ke Workspace</a>
+
+        </div>
     </div>
 
     @if(session('status'))
@@ -27,6 +30,9 @@
             title="Ringkasan status data per generasi"
             lead="Memantau kelengkapan data terverifikasi, estimasi, dan poin yang belum memiliki sumber."
         />
+        <a href="{{ route('curator.cars.create') }}" class="font-ui inline-flex h-10 items-center gap-1.5 rounded-[var(--radius-control)] bg-navy px-4 text-[14px] font-semibold text-white hover:bg-navy-hover">
+                + Tambah Model Mobil
+            </a>
         <div class="mt-5 overflow-x-auto border-t border-line bg-white">
             <table class="w-full border-collapse text-left">
                 <thead>
