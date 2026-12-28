@@ -13,7 +13,7 @@
 
     <div id="km-chat-root" class="mt-8 max-w-[780px]">
         {{-- Banner status mode --}}
-        {{-- @if($mode === 'demo')
+        @if($mode === 'demo')
             <div data-chat-banner class="flex items-start gap-3 rounded-[var(--radius-control)] border-[1.5px] border-dashed border-demo-ink bg-white p-3.5 text-small text-demo-ink">
                 <svg aria-hidden="true" class="mt-0.5 size-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
                 <div>
@@ -29,7 +29,7 @@
                 <span class="font-ui font-semibold">Terhubung ke layanan AI</span>
                 <span class="text-ink-2">· Jawaban tetap dibatasi pada data katalog Kawan Mobil.</span>
             </div>
-        @endif --}}
+        @endif
 
         {{-- Contoh pertanyaan --}}
         <section class="mt-6" aria-labelledby="h-contoh-tanya">
