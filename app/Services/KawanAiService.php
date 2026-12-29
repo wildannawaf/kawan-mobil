@@ -72,7 +72,7 @@ class KawanAiService
 
         try {
             if ($det['provider'] === 'gemini') {
-                $model = config('kawan.ai_model') ?: 'gemini-2.5-flash';
+                $model = config('kawan.ai_model') ?: 'gemini-3.5-flash-lite';
                 $key = (string) config('kawan.gemini_api_key');
                 $res = Http::timeout(25)->post(
                     "https://generativelanguage.googleapis.com/v1beta/models/{$model}:generateContent?key=".urlencode($key),
@@ -249,7 +249,7 @@ class KawanAiService
             ];
         }
 
-        // 4. Budget / rekomendasi
+        // 4. budget / rekomendasi
         if ($budget !== null) {
             $budgetJt = (int) round($budget / Format::JT);
             $wantsFamily = str_contains($q, 'keluarga') || str_contains($q, '7') || str_contains($q, 'anak') || str_contains($q, 'mudik') || str_contains($q, 'mpv');
